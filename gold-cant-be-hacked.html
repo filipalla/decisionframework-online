@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gold Can&rsquo;t Be Hacked: Bitcoin, Ethereum and the Panic of December 2026 | DecisionFramework</title>
+<link rel="canonical" href="https://decisionframework.online/gold-cant-be-hacked.html">
+<meta name="description" content="Bitcoin crashed to $42,000 on a quantum-computing scare. Nothing was hacked. What the panic, four years of data, the cycle fractal and the Fibonacci levels say about Bitcoin, Ether and gold, and why selling here may look foolish in six months.">
+<meta property="og:type" content="article"><meta property="og:url" content="https://decisionframework.online/gold-cant-be-hacked.html"><meta property="og:title" content="Gold Can&rsquo;t Be Hacked: Bitcoin, Ethereum and the Panic of December 2026">
+<meta property="og:description" content="Panic news, not danger news. The cycle fractal, the Fibonacci levels and the arithmetic of recovery: what the charts say next for Bitcoin, Ether and gold.">
+<meta property="og:image" content="https://decisionframework.online/images/og/gold-cant-be-hacked.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@DecisionFW">
+<link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><meta name="theme-color" content="#111214">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Gold Can't Be Hacked: Bitcoin, Ethereum and the Panic of December 2026","keywords":"Bitcoin, Ethereum, Ether, gold, quantum computing, elliptic curve, ECDSA, SHA-256, crypto crash December 2026, Bitcoin ETF outflows, Fibonacci, crypto cycle, fear and greed index, real yields","datePublished":"2026-12-05","author":{"@type":"Person","name":"Filip Allaert"},"publisher":{"@type":"Organization","name":"DecisionFramework"},"image":"https://decisionframework.online/images/og/gold-cant-be-hacked.png","mainEntityOfPage":"https://decisionframework.online/gold-cant-be-hacked.html"}</script>
+<style>
+:root{--bg:#111214;--surface:#1b1b1d;--gold:#c6a15b;--light:#e2c887;--text:#f1eadb;--muted:#b8b0a1;--line:rgba(198,161,91,.45);--heavy:#c9a0dc;--lite:#8fb0d8;--ctl:#e09c84}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 50% 0%,#49391c 0%,var(--bg) 38%);color:var(--text);font:17px/1.75 Georgia,serif}a{color:var(--light)}.wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+nav{display:flex;justify-content:space-between;gap:20px;padding:22px 0;border-bottom:1px solid var(--line);font:12px Arial;letter-spacing:.1em;text-transform:uppercase}nav a{text-decoration:none;color:var(--muted)}
+header{text-align:center;padding:96px 0 56px}header .eyebrow,.label{color:var(--light);font:12px Arial;letter-spacing:.22em;text-transform:uppercase}
+h1{font-size:clamp(3rem,8vw,6rem);font-weight:400;line-height:1.05;margin:26px auto;max-width:900px}.subtitle{color:var(--light);font-size:clamp(1.15rem,2.4vw,1.6rem);font-style:italic;max-width:800px;margin:auto}
+.caption{text-align:center;color:var(--muted);font:13px Arial;letter-spacing:.05em;margin-top:12px}
+h2{color:var(--light);font-size:clamp(2rem,4vw,2.9rem);font-weight:400;line-height:1.15;margin:64px 0 18px}h3{font-weight:400}
+p{color:var(--muted)}main{padding:56px 0 100px;border-top:1px solid var(--line)}
+.lead{font-size:1.22rem;color:var(--text);max-width:840px}
+.chain{padding:22px 24px;margin:28px 0;background:rgba(198,161,91,.1);border-left:3px solid var(--gold);color:var(--light);font-size:1.08rem}
+.deadline{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;padding:24px 26px;margin:0 0 10px;border:2px solid var(--light);background:linear-gradient(160deg,#2a2112,#1b1b1d)}
+.deadline .big{font:400 3.4rem/1 Georgia,serif;color:var(--light);text-align:center}.deadline .big small{display:block;font:11px Arial;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:6px}
+.deadline p{margin:6px 0 0;color:var(--text);font:15px/1.6 Arial,sans-serif}
+.cards3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:24px 0}
+.box{padding:20px;background:var(--surface);border:1px solid var(--line);min-width:0}.box h3{margin:6px 0 8px;font-size:1.2rem;color:var(--text)}.box p{margin:0;font:14.5px/1.6 Arial,sans-serif}.box .label{font-size:11px}
+.tw{overflow-x:auto;margin:20px 0}
+table.t{width:100%;border-collapse:collapse;font:14px/1.5 Arial,sans-serif;color:var(--muted)}
+.t th{text-align:left;color:var(--light);font-weight:400;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px;border-bottom:1px solid var(--gold);white-space:nowrap}
+.t td{padding:9px 10px;border-bottom:1px solid rgba(198,161,91,.18);vertical-align:top}.t td:first-child{color:var(--text);white-space:nowrap}
+.t td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}.t th.n{text-align:right}
+.sym{display:inline-block;min-width:30px;padding:1px 6px;margin-right:8px;border:1px solid var(--line);text-align:center;font:bold 12px Arial;color:var(--light)}
+.k{display:inline-block;padding:1px 7px;font:10.5px Arial;letter-spacing:.08em;text-transform:uppercase;border:1px solid;white-space:nowrap}
+.k.l{color:var(--lite);border-color:var(--lite)}.k.h{color:var(--heavy);border-color:var(--heavy)}.k.o{color:var(--muted);border-color:var(--line)}
+.k.c{color:var(--ctl);border-color:var(--ctl)}.k.s{color:var(--light);border-color:var(--gold)}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font:13px Arial;color:var(--muted);margin:6px 0}
+.bars{margin:18px 0}.bar{display:grid;grid-template-columns:150px 1fr 90px;gap:12px;align-items:center;margin:6px 0;font:14px Arial;color:var(--text)}
+.bar span.track{height:14px;background:rgba(198,161,91,.08);position:relative}.bar span.fill{position:absolute;left:0;top:0;bottom:0;background:var(--light)}.bar span.fill.r{background:var(--lite)}
+.bar .v{text-align:right;color:var(--muted);font-variant-numeric:tabular-nums}
+.gap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:22px 0}
+.gap .box .v{font:400 1.7rem/1.2 Georgia,serif;color:var(--text);margin:8px 0 2px}.gap .box .v2{font:400 1.7rem/1.2 Georgia,serif;color:var(--ctl)}
+.ex{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:20px 0}
+.ex .box h3 small{font:12px Arial;color:var(--light);letter-spacing:.06em;margin-left:6px}
+.steps{padding-left:22px;color:var(--muted);font:15px/1.65 Arial,sans-serif}.steps li{margin-bottom:8px}.steps b{color:var(--text);font-weight:normal}
+.cta{margin:60px 0 0;padding:34px 26px;text-align:center;border:2px solid var(--light);background:linear-gradient(160deg,#2a2112,#1b1b1d)}
+.cta .badge{display:inline-block;padding:6px 14px;background:var(--gold);color:#111214;font:bold 12px Arial;letter-spacing:.18em;text-transform:uppercase}
+.cta h2{margin:16px 0 8px;color:var(--text)}.cta p{max-width:720px;margin:0 auto 18px}
+.buys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;max-width:880px;margin:0 auto}
+.buy{position:relative;display:block;padding:22px 14px 16px;background:var(--light);color:#111214;text-decoration:none;font:bold 17px Arial;letter-spacing:.06em;text-transform:uppercase}
+.buy small{display:block;margin-top:4px;font:13px Arial;letter-spacing:0;text-transform:none}.buy.best{box-shadow:0 0 0 3px rgba(226,200,135,.4)}.buy.plain{background:transparent;color:var(--light);border:2px solid var(--gold)}
+.buy .flag{position:absolute;top:-11px;left:50%;transform:translateX(-50%);background:#111214;color:var(--light);border:1px solid var(--light);padding:2px 10px;font:bold 10px Arial;letter-spacing:.14em;white-space:nowrap}
+.button{display:inline-block;padding:11px 18px;border:1px solid var(--gold);text-decoration:none;font:12px Arial;letter-spacing:.1em;text-transform:uppercase}
+.fine{font:13px/1.7 Arial,sans-serif;color:var(--muted);margin-top:40px}
+.sources{font:14px/1.7 Arial,sans-serif;color:var(--muted)}.sources li{margin-bottom:6px}
+footer{padding:30px 0;border-top:1px solid var(--line);font:13px Arial;color:var(--muted)}
+a:focus-visible{outline:2px solid var(--light);outline-offset:2px}
+@media(max-width:900px){.cards3,.gap{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){.wrap{width:min(100% - 28px,1100px)}nav{flex-direction:column}.cards3,.gap,.ex,.buys{grid-template-columns:1fr}.deadline{grid-template-columns:1fr}.bar{grid-template-columns:100px 1fr 70px}}
+.fig{background:var(--surface);border:1px solid var(--line);padding:12px;margin:28px 0}.fig img{width:100%;height:auto;display:block;background:#fff}.fig figcaption{font:13.5px/1.6 Arial,sans-serif;color:var(--muted);margin-top:10px}.lv{padding-left:22px;color:var(--muted);font:15px/1.65 Arial,sans-serif}.lv li{margin-bottom:6px}.lv b{color:var(--text)}.hold{padding:24px 26px;margin:34px 0 0;border:2px solid var(--light);background:linear-gradient(160deg,#2a2112,#1b1b1d);color:var(--text);font-size:1.1rem}
+</style>
+<script src="/tier.js?v=20261122" defer></script>
+</head>
+<body>
+<nav class="wrap">
+  <a href="/">DecisionFramework.online</a>
+  <span><a href="/insights-and-partners.html#analyses">Insights</a> &middot; <a href="https://desk.decisionframework.online/">The Desk</a> &middot; <a href="/private-client.html" style="color:var(--light)">&#10022; Private Client</a></span>
+</nav>
+<header class="wrap">
+  <div class="eyebrow">The Gold Decision Framework &middot; Gold &amp; crypto</div>
+  <h1>Gold Can&rsquo;t Be Hacked</h1>
+  <p class="subtitle">Bitcoin crashed on a quantum scare this week. Nothing was hacked. What the panic, four years of data and the cycle charts say about Bitcoin, Ether and gold.</p>
+  <p class="caption">5 December 2026 &middot; Filip Allaert</p>
+</header>
+<main class="wrap">
+  <p class="lead">This week Bitcoin crashed on a fear, not a failure. On 2 December the NSA, CISA and the White House cyber office urged US national-security systems to speed up their move to quantum-resistant cryptography. Two days later Bitcoin flash-crashed to about $42,000, its lowest since early 2024, with about $3.6 billion of leveraged bets liquidated.</p>
+  <p>Read closely, the warning said nothing new about Bitcoin. A future quantum computer could in theory break the elliptic-curve signatures that authorise spending. It would not break the SHA-256 hashing behind mining and addresses, and nothing in Bitcoin&rsquo;s code has been broken. Cracking Bitcoin&rsquo;s curve needs roughly 1,200 to 2,330 error-corrected logical qubits; the best machines of 2026 have about a hundred at most. A quantum-resistant address type (BIP-360) was already merged in February. The real issue is a migration deadline for coins whose public keys are already exposed, years out, not a hack this week. What crashed was a leveraged market tripping over a headline, and it shows clearly how differently a coin and a bar of metal react to fear.</p>
+  <div class="tw"><table class="t">
+    <thead><tr><th></th><th class="n">5 Dec 2026</th><th class="n">Change this week</th><th class="n">From the peak</th></tr></thead>
+    <tbody>
+      <tr><td>Bitcoin (USD)</td><td class="n">about 42,200</td><td class="n">about &minus;28% (from 58,900 on 2 Dec)</td><td class="n">about &minus;67% (peak near 126,300, Oct 2025)</td></tr>
+      <tr><td>Ether (USD)</td><td class="n">about 1,333</td><td class="n">about &minus;20%</td><td class="n">about &minus;73% (peak near 4,950, Aug 2025)</td></tr>
+      <tr><td>Gold (USD per ounce)</td><td class="n">about 3,783</td><td class="n">roughly flat</td><td class="n">about &minus;32% (peak near 5,586, early 2026)</td></tr>
+    </tbody>
+  </table></div>
+  <p>Gold has had a hard year too. But a 32% fall from a record is a correction; a fall of two-thirds or more in Bitcoin and Ether is a different kind of event, and Ether has fared worst of the three. The question for a gold investor is not which coin wins, but what 2026 has shown about each asset when money gets expensive and trust gets tested.</p>
+
+  <h2>The long view: since January 2023</h2>
+  <p>Zoom out to January 2023, the start of this cycle, and the picture is less one-sided. Bitcoin is still up about 2.5 times, ahead of gold at roughly 2 times. But at its peak in late September 2025 it was up more than 7 times, and most of that gain is gone. Ether is barely above where it started: up about 8% in almost four years.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/crypto-gold-since-2023.png" alt="Line chart: gold, Bitcoin and Ether indexed to 100 in January 2023. Bitcoin about 253, gold about 202, Ether about 108." loading="lazy" width="1800" height="1012"><figcaption>Gold, Bitcoin and Ether since January 2023, weekly closes indexed to 100. Source: Yahoo Finance (BTC-USD, ETH-USD, COMEX gold futures).</figcaption></figure>
+  <p>The second chart shows what the ride cost. On weekly closes, gold&rsquo;s worst fall in the whole period is the current one, about 28%. Bitcoin spent much of 2026 between 40% and 50% below its high before this week&rsquo;s slide took it to about 65%. Ether had already been more than half off its high twice before this year&rsquo;s fall to about 71%.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/crypto-gold-drawdown.png" alt="Drawdown chart: gold about minus 28%, Bitcoin about minus 65%, Ether about minus 71% from their highest weekly close since 2023." loading="lazy" width="1800" height="1012"><figcaption>Distance from each asset&rsquo;s highest weekly close since January 2023. Source: Yahoo Finance.</figcaption></figure>
+  <p>That is the real difference for someone protecting wealth. Over four years crypto can still beat gold, but only if you can sit through falls of 60% to 70% along the way. Gold&rsquo;s worst drawdown in the same period was well under half that.</p>
+
+  <h2>The scene: Wall Street got in, then pulled money out</h2>
+  <p>Crypto is now an ETF market. US spot Bitcoin ETFs had their worst month on record in November 2026, with about $6.2 billion of outflows, and their assets fell below $70 billion. Spot Ether ETFs lost about $1.3 billion in November up to the 26th. Analysts point to the same culprits that hit gold: expected Fed hikes and a rout in AI stocks.</p>
+  <p>The rulebook is half-written. The 2025 GENIUS Act regulates dollar stablecoins, and the stablecoin market passed $300 billion this year, almost all of it pegged to the dollar and backed by short-dated Treasuries. The broader market-structure bill, the CLARITY Act, failed a Senate vote on 15 September 2026 (49 to 50, short of the 60 needed), so it is unlikely to become law this year. In the EU, MiCA is in force, and MiCA-compliant euro stablecoins grew about 14-fold.</p>
+  <p>The biggest corporate buyer took a hit too. MSCI removed Strategy, which holds about 850,000 bitcoin or roughly 4% of all coins, from its global indexes at the 30 November close. MSCI classed it as a non-operating company, forcing index funds to sell an estimated $1.5 to $2.8 billion of its shares.</p>
+
+  <h2>Bitcoin as digital gold: a hedge that changes its mind</h2>
+  <p>2026 tested the digital-gold claim three times, with three different answers.</p>
+  <div class="tw"><table class="t">
+    <thead><tr><th>Period</th><th>How Bitcoin traded</th><th>Gold</th></tr></thead>
+    <tbody>
+      <tr><td>Spring 2026</td><td>Like a tech stock: 30-day correlation with the Nasdaq 100 near 0.80, a record 0.96 in April</td><td>Hit record highs while Bitcoin fell about 50%</td></tr>
+      <tr><td>Late summer 2026</td><td>Like gold: 90-day correlation with gold above 0.5, the highest since tracking began; Nasdaq link down to about 0.30</td><td>Near $4,350 in mid-September</td></tr>
+      <tr><td>November 2026</td><td>Like a risk asset again: &minus;23%, record ETF outflows, blamed on hike fears and an AI-stock rout</td><td>Held up and rebounded late in the month</td></tr>
+    </tbody>
+  </table></div>
+  <p>The pattern is consistent with gold&rsquo;s own driver. When real yields rise and liquidity tightens, Bitcoin soaks up the pain like a long-duration tech asset. When the worry is debt and currency debasement, it trades alongside gold. One analyst description fits well: high-beta digital gold, not a substitute for bullion.</p>
+  <p>That difference matters at exactly the wrong moment. Gold has a buyer of last resort in central banks. Bitcoin&rsquo;s marginal buyer is an ETF investor who sells when rates bite.</p>
+
+  <h2>Ethereum: Wall Street&rsquo;s rails, a weak token</h2>
+  <p>Ethereum is winning the plumbing and losing the price. BlackRock&rsquo;s 2026 outlook puts more than 65% of tokenized assets on Ethereum, from money-market funds to tokenized gold. The Fusaka upgrade raised block capacity by a third and cut the average transaction cost by about two-thirds. BlackRock now runs a staking-enabled Ether ETF.</p>
+  <p>About a third of all Ether is staked, earning roughly 2.6% a year. But most of that reward is paid in newly issued Ether, and a live proposal (EIP-8361) would cut it to about 1.2% at today&rsquo;s staking level. Set that against a US 10-year real yield near 2.9% with no token risk, and Ether&rsquo;s yield looks thin.</p>
+  <p>That is the core tension. Tokenization can grow on Ethereum while Ether itself falls, because the banks using the rails do not need to hold much of the token. Ether is down about 55% since 1 January, and its ETFs bled money in October and November.</p>
+
+  <h2>Who is buying: companies and ETFs, not central banks</h2>
+  <p>The buyer base is the biggest difference between crypto and gold.</p>
+  <div class="tw"><table class="t">
+    <thead><tr><th></th><th>Gold</th><th>Bitcoin</th><th>Ether</th></tr></thead>
+    <tbody>
+      <tr><td>Largest steady buyer</td><td>Central banks: 321 tonnes in Q3 2026 alone</td><td>Strategy, about 850,000 BTC (about 4% of supply)</td><td>Treasury companies such as BitMine</td></tr>
+      <tr><td>Central bank holdings</td><td>Rising; 89% of reserve managers expect more</td><td>A $1 million Czech test portfolio, outside official reserves</td><td>None known</td></tr>
+      <tr><td>What happens in a sell-off</td><td>Official buying tends to rise on dips</td><td>ETF redemptions and forced index selling</td><td>ETF redemptions</td></tr>
+    </tbody>
+  </table></div>
+  <p>The Czech National Bank is the exception that proves the rule. Its governor argued at a Bitcoin conference in April 2026 that a 1% allocation could lift returns without adding risk. Yet its only purchase is a small test portfolio kept outside the reserves. The US Strategic Bitcoin Reserve holds seized coins and does not buy in the market.</p>
+  <p>So crypto&rsquo;s floor is made of leveraged companies and ETF holders. Both sell when money gets expensive, which is exactly when gold&rsquo;s official buyers step in.</p>
+
+  <h2>What it means for a gold investor</h2>
+  <p>Crypto is not a replacement for gold in a protection plan. It is a different bet that sometimes rhymes with it. Gold is insurance with an official buyer behind it. Bitcoin is a scarce asset whose buyers are mostly investors, so it behaves like a leveraged version of the mood of the day.</p>
+  <p>If you hold some, treat it as the speculative edge of the house, not the foundation:</p>
+  <ol class="steps">
+    <li><b>Size it so a 50% fall is survivable.</b> Bitcoin is now about two-thirds below its peak, and this week alone it lost more than a quarter.</li>
+    <li><b>Watch real yields first.</b> The same 10-year real yield that sets gold&rsquo;s cost has set crypto&rsquo;s direction in 2026. Rising real yields have hurt crypto far more than gold.</li>
+    <li><b>Watch the flows.</b> ETF outflows and forced selling, such as the Strategy index exit, are crypto&rsquo;s version of central-bank demand, only pointing the other way in a squeeze.</li>
+    <li><b>Know what you own.</b> An ETF, a coin in your own wallet and a treasury company are three different risks with the same ticker on the chart.</li>
+  </ol>
+  <p>The honest summary of 2026: when money got expensive, gold bent and crypto broke. But this week&rsquo;s crash came from a misread headline, not a broken network, and washouts on bad news are exactly where contrarians start paying attention. For a gold investor the signal is the same for both: when the 10-year real yield rolls over, crypto has usually been first to respond, and gold follows with its official buyers behind it. That is the turn the desk is watching.</p>
+
+  <h2>Panic news, not danger news: what the charts say next</h2>
+  <p>This week&rsquo;s crash was panic, not danger. Nothing was hacked, no code broke, and the quantum timeline did not move. What broke was nerve. On 4 December the Crypto Fear &amp; Greed Index fell to 6 out of 100, about as low as it goes, and edged up to 9 the next day while prices held near the lows. Emotion usually peaks before price does.</p>
+  <p>The charts point the same way.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/crypto-fractal.png" alt="Two panels, Bitcoin and Ether: the 2023 to 2026 cycle laid over the 2020 to 2022 cycle, both scaled to 100 at their peak. Bitcoin now 35 at week 62; the 2022 low was 24 at week 54." loading="lazy" width="1800" height="1012"><figcaption>The fractal: this cycle laid over the last one, both scaled to 100 at their peak and aligned on weeks from the peak. Weekly closes, Yahoo Finance.</figcaption></figure>
+  <p>Laid over the last cycle, this one has the same shape: a peak, a fall of about half, a relief rally, then a final flush. In 2022 that flush (the FTX collapse) came 54 weeks after the peak and marked the low. Bitcoin is now 62 weeks past its peak. A Fibonacci retracement of the whole cycle, from the November 2022 low of $15,808 to the $126,325 peak, puts the 78.6% level at $39,459, just under this week&rsquo;s lows.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/btc-fib.png" alt="Bitcoin weekly closes since 2020 with Fibonacci levels of the 2022 to 2025 cycle; price at about 42,200 sits just above the 78.6% level at 39,459." loading="lazy" width="1800" height="1012"><figcaption>Bitcoin and the Fibonacci retracement of the whole cycle, from the November 2022 low to the 2025 peak. Weekly closes, Yahoo Finance; levels from intraday extremes.</figcaption></figure>
+  <p>For Ether the line to watch is the April 2025 monthly low at $1,388.21, only about $55 above today&rsquo;s price. It broke this week; a close back above it would turn the break into a trap.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/eth-fib.png" alt="Ether weekly closes since 2020 with Fibonacci levels; price at about 1,333 is below the 78.6% level at 1,761 and just under the April 2025 low at 1,388." loading="lazy" width="1800" height="1012"><figcaption>Ether, its Fibonacci levels from the 2022 low to the 2025 peak, and the April 2025 monthly low at $1,388.21. Weekly closes, Yahoo Finance.</figcaption></figure>
+  <p>The timing fits too. The Fed decides on 9 December and November CPI follows on the 10th. With a hike already priced in and year-end tax-loss selling fading by mid-December, the window for a low is the next ten trading days, and the December monthly close on 31 December should make the picture clear.</p>
+  <p>Then there is the arithmetic of recovery, which is what makes selling here so costly:</p>
+  <div class="tw"><table class="t">
+    <thead><tr><th>Fall</th><th class="n">Rise needed to get back</th></tr></thead>
+    <tbody>
+      <tr><td>Gold, about &minus;28% from its high</td><td class="n">+39%</td></tr>
+      <tr><td>Bitcoin, about &minus;50% since late October</td><td class="n">+100%</td></tr>
+      <tr><td>Ether, about &minus;53% since late October</td><td class="n">+113%</td></tr>
+      <tr><td>Bitcoin, about &minus;65% from its peak</td><td class="n">+186%</td></tr>
+      <tr><td>Ether, about &minus;71% from its peak</td><td class="n">+245%</td></tr>
+    </tbody>
+  </table></div>
+  <p>Read the other way, the same table is the opportunity. Bitcoin only has to return to its late-October level of about $84,500, and Ether to about $2,830, to double from here.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/recovery-math.png" alt="Bar chart of the fall and the rise needed to recover: gold minus 28% needs plus 39%; Bitcoin minus 50% needs plus 100%; Ether minus 53% needs plus 113%; Bitcoin minus 65% needs plus 186%; Ether minus 71% needs plus 245%." loading="lazy" width="1800" height="1012"><figcaption>The arithmetic of recovery. Read the other way, it is the bottom-buyer&rsquo;s upside.</figcaption></figure>
+  <p>Zoom all the way out to 2020 and the perspective is plain: two crypto cycles, each with a deep bear phase, and one steady gold line underneath them.</p>
+  <figure class="fig"><img src="/charts/2026-12-05/crypto-gold-since-2020.png" alt="Log-scale chart of gold, Bitcoin and Ether indexed to 100 in January 2020: Ether about 949, Bitcoin about 526, gold about 243, with the two crypto bear phases shaded." loading="lazy" width="1800" height="1012"><figcaption>Since January 2020: two crypto cycles, one steady gold line. Weekly closes indexed to 100, log scale; shaded areas are the two bear phases. Source: Yahoo Finance.</figcaption></figure>
+  <div class="hold">Our view: selling at these prices, into a panic about a threat that is years away, risks looking very foolish in six months. That does not make crypto a replacement for gold, and levels can fail: a weekly close below about $39,500 in Bitcoin would open a deeper leg. But for anyone already holding, the case for capitulating now is weak, and for patient contrarians the risk/reward has turned in their favour. Gold remains the foundation; this is where the speculative edge of the house gets interesting again.</div>
+
+  <section class="cta" style="margin-top:44px;border-color:#f7931a;background:linear-gradient(160deg,#2b1a08,#1b1b1d)">
+    <span class="badge" style="background:#f7931a">&#8383; For crypto holders</span>
+    <h2>Crypto&rsquo;s turn signal lives on a gold desk</h2>
+    <p style="color:var(--text)">All of 2026, Bitcoin and Ether moved on the US 10-year real yield. The desk tracks it <b>live, intraday, around the clock</b>: through the Asian, European and US sessions, with futures carry overnight. When it rolls over, crypto has been first to move. Watch the bottom form in real time, not in tomorrow&rsquo;s headlines.</p>
+    <ul style="max-width:640px;margin:0 auto 22px;text-align:left;color:var(--text);font:15.5px/1.7 Arial,sans-serif">
+      <li><b>Live real yield</b>: level, basis-point change and chart versus yesterday&rsquo;s close</li>
+      <li><b>Asia, Europe and US session wraps</b>: what moved risk, every trading day</li>
+      <li><b>Shanghai and India gold premiums</b>: where the real money hides when crypto breaks</li>
+      <li><b>The Protection Map</b>: how much of your wealth sits outside the system that just scared you</li>
+    </ul>
+    <div class="buys">
+      <a class="buy best" href="https://payhip.com/buy?link=yz6ei" style="background:#f7931a"><span class="flag">Best value</span>12 months &middot; &euro;199<small>about &euro;16.60 a month</small></a>
+      <a class="buy" href="https://payhip.com/buy?link=FR6zL"><span class="flag">Save 20%</span>6 months &middot; &euro;129<small>about &euro;21.50 a month</small></a>
+      <a class="buy plain" href="https://payhip.com/buy?link=zbK9m">1 month &middot; &euro;27<small>watch the bottom form</small></a>
+    </div>
+    <p style="margin:18px auto 0;font:14px Arial,sans-serif">Coins can be hacked, frozen or forked. <a href="/free-preview.html" style="font-weight:bold">Read why gold can&rsquo;t: the free preview of <em>The Gold Investor</em> &rarr;</a></p>
+  </section>
+
+  <a href="/private-client.html" style="display:block;margin:40px 0 0;padding:26px 28px;border:2px solid var(--light);background:linear-gradient(120deg,#3a2c14,#1b1b1d);text-decoration:none;color:var(--text)">
+    <span style="display:inline-block;padding:5px 12px;background:var(--light);color:#111214;font:bold 12px Arial;letter-spacing:.16em;text-transform:uppercase">&#10022; Free in Private Client</span>
+    <span style="display:block;margin:14px 0 6px;font:400 clamp(1.5rem,3vw,2.1rem)/1.25 Georgia,serif;color:var(--light)">Watch gold&rsquo;s floor every morning.</span>
+    <span style="display:block;font:15.5px/1.6 Arial,sans-serif;color:var(--text)">The Asia Overnight headline and first points, the Shanghai and India gold premiums, and yesterday&rsquo;s Europe and US wraps, free with your email.</span>
+    <span style="display:inline-block;margin-top:16px;padding:13px 22px;background:var(--light);color:#111214;font:bold 15px Arial;letter-spacing:.08em;text-transform:uppercase">Open Private Client &rarr;</span>
+  </a>
+
+  <section class="cta" style="margin-top:28px">
+    <span class="badge">&#9733; The full desk</span>
+    <h2>The live real yield, intraday, with the Shanghai and India premiums</h2>
+    <p>The 10-year real-yield estimate moves through the Asian, European and US sessions, with a TIP cross-check and an inflation-day warning. Plus the Asia Overnight, Europe Midday and US Close, the Protection Map and the Gold Pulse app.</p>
+    <div class="buys">
+      <a class="buy best" href="https://payhip.com/buy?link=yz6ei"><span class="flag">Best value</span>12 months &middot; &euro;199<small>about &euro;16.60 a month</small></a>
+      <a class="buy" href="https://payhip.com/buy?link=FR6zL"><span class="flag">Save 20%</span>6 months &middot; &euro;129<small>about &euro;21.50 a month</small></a>
+      <a class="buy plain" href="https://payhip.com/buy?link=zbK9m">1 month &middot; &euro;27<small>try the desk</small></a>
+    </div>
+  </section>
+
+  <p class="fine">Prices are weekly and daily closes from Yahoo Finance and Binance as of 5 December 2026; the real-yield estimate comes from the DecisionFramework desk. Fibonacci levels and cycle comparisons describe past price behaviour and do not predict it. Educational content to support your own research and decisions.</p>
+  <p class="fine" style="margin-top:8px">Not financial advice. May contain affiliate links. Disclosures: <a href="/disclosures.html">decisionframework.online/disclosures.html</a></p>
+
+<!-- share-follow:start -->
+<section aria-label="Share, follow and subscribe" style="margin:44px 0 0;padding:26px 28px;border:1px solid rgba(198,161,91,.45);background:#1b1b1d;font-family:Arial,Helvetica,sans-serif">
+  <div style="color:#e2c887;font:12px Arial;letter-spacing:.22em;text-transform:uppercase">Found this useful?</div>
+  <h3 style="margin:8px 0 6px;font:400 1.5rem/1.3 Georgia,serif;color:#f1eadb">Share it with someone who owns gold, or should.</h3>
+  <p style="margin:0 0 16px;font:15px/1.6 Arial,sans-serif;color:#b8b0a1">One forward helps more than you think: this research stays independent because readers pass it on.</p>
+  <div style="display:flex;flex-wrap:wrap;gap:10px">
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fdecisionframework.online%2Fgold-cant-be-hacked.html">Share on LinkedIn</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://x.com/intent/post?url=https%3A%2F%2Fdecisionframework.online%2Fgold-cant-be-hacked.html&amp;text=Gold%20Can%27t%20Be%20Hacked%3A%20Bitcoin%2C%20Ethereum%20and%20the%20Panic%20of%20December%202026">Share on X</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://wa.me/?text=Gold%20Can%27t%20Be%20Hacked%3A%20Bitcoin%2C%20Ethereum%20and%20the%20Panic%20of%20December%202026%20https%3A%2F%2Fdecisionframework.online%2Fgold-cant-be-hacked.html">WhatsApp</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" href="mailto:?subject=Gold%20Can%27t%20Be%20Hacked%3A%20Bitcoin%2C%20Ethereum%20and%20the%20Panic%20of%20December%202026&amp;body=https%3A%2F%2Fdecisionframework.online%2Fgold-cant-be-hacked.html">Email a friend</a>
+    <button type="button" style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" onclick="(function(b){try{navigator.clipboard.writeText('https://decisionframework.online/gold-cant-be-hacked.html');b.textContent='Link copied';}catch(x){prompt('Copy this link:','https://decisionframework.online/gold-cant-be-hacked.html');}})(this)">Copy link</button>
+  </div>
+  <div style="margin-top:22px;color:#e2c887;font:12px Arial;letter-spacing:.22em;text-transform:uppercase">Follow for the next one</div>
+  <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:10px">
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://www.linkedin.com/in/filipallaert/">Follow on LinkedIn</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://x.com/DecisionFW">Follow @DecisionFW</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://www.youtube.com/@DecisionFW">YouTube</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://www.instagram.com/goldframework/">Instagram</a>
+    <a style="display:inline-block;padding:10px 15px;border:1px solid #c6a15b;color:#e2c887;text-decoration:none;font:12px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;background:transparent;cursor:pointer" target="_blank" rel="noopener" href="https://stonecold886.substack.com">Substack</a>
+  </div>
+  <div style="margin-top:24px;padding:20px 22px;border:1px solid #e2c887;background:linear-gradient(120deg,#2a2112,#151517)">
+    <div style="display:inline-block;padding:5px 12px;background:linear-gradient(180deg,#d4202f,#a50f1c);border:1px solid #e2c887;color:#ffe08a;font:700 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase">&#9733; Free newsletter &middot; every Sunday</div>
+    <h3 style="margin:12px 0 6px;font:400 1.35rem/1.3 Georgia,serif;color:#e2c887">The Sunday Weather Report</h3>
+    <p style="margin:0 0 14px;font:14.5px/1.6 Arial,sans-serif;color:#b8b0a1">Which of the four economic weathers the market is pricing, what changed this week, and where gold, real rates and oil stand. Five minutes, straight from a trader&rsquo;s desk. Bonus: the free preview of <em>The Gold Investor</em> and extra savings on the full deal.</p>
+    <form action="https://app.kit.com/forms/9913050/subscriptions" method="post" style="display:flex;flex-wrap:wrap;gap:10px">
+      <label for="dfs-email" style="position:absolute;left:-9999px">Email address</label>
+      <input id="dfs-email" type="email" name="email_address" placeholder="Your email address" required autocomplete="email" style="flex:1 1 220px;min-width:0;padding:13px 14px;background:#111214;color:#f1eadb;border:1px solid rgba(198,161,91,.45);font:16px Arial,sans-serif">
+      <button type="submit" style="flex:0 0 auto;padding:13px 20px;background:linear-gradient(180deg,#d4202f,#a50f1c);color:#ffe08a;border:1px solid #e2c887;font:700 14px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer">&#9993; Send me the Sunday report</button>
+    </form>
+    <p style="margin:10px 0 0;font:12.5px/1.6 Arial,sans-serif;color:#b8b0a1">You&rsquo;ll get a confirmation email first: click the link in it to start. Unsubscribe anytime.</p>
+  </div>
+</section>
+<!-- share-follow:end -->
+
+  <h2>Sources</h2>
+  <ul class="sources">
+    <li>The 4 December crash and liquidations: <a href="https://www.ig.com/uk/learn/crypto/bitcoin-crash-two-year-low-encryption-warning" target="_blank" rel="noopener">IG</a>; <a href="https://finance.yahoo.com/markets/crypto/articles/why-cybersecurity-scare-sent-bitcoin-205856529.html" target="_blank" rel="noopener">AP via Yahoo Finance</a>; <a href="https://longbridge.com/en/news/307806724" target="_blank" rel="noopener">Longbridge</a>; <a href="https://www.cryptotimes.io/2026/12/04/bitcoin-price-crash-btc-hits-2-year-low-near-51k-after-ai-warning/" target="_blank" rel="noopener">Crypto Times</a>.</li>
+    <li>Quantum risk, signatures versus hashing: <a href="https://arxiv.org/html/2606.14484v1" target="_blank" rel="noopener">arXiv, Quantum Horizon</a>; <a href="https://www.galaxy.com/insights/research/bitcoin-quantum-computing-risk" target="_blank" rel="noopener">Galaxy Research</a>; <a href="https://coinedition.com/quantum-fears-around-bitcoin-are-overstated-says-coinshares/" target="_blank" rel="noopener">CoinShares via CoinEdition</a>; BIP-360 merged February 2026.</li>
+    <li>ETF flows: <a href="https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow" target="_blank" rel="noopener">Cointelegraph, 1 December 2026</a>; <a href="https://cointelegraph.com/news/bitcoin-etfs-near-record-5-billion-monthly-outflows" target="_blank" rel="noopener">Cointelegraph, 25 November 2026</a>; <a href="https://theblock.co/news/markets/2026-11-26-spot-bitcoin-etfs-worst-month-november-446814" target="_blank" rel="noopener">The Block</a>; Ether: <a href="https://cryptoticker.io/en/ethereum-price-november-26-percent-drop-etf-outflows/" target="_blank" rel="noopener">Cryptoticker</a>; <a href="https://finance.yahoo.com/markets/crypto/articles/ethereum-ever-move-past-4-214344099.html" target="_blank" rel="noopener">Yahoo Finance</a>.</li>
+    <li>Regulation: <a href="https://www.orrick.com/en/Insights/2026/10/The-CLARITY-Act-Stalls-in-the-Senate-Whats-Next-for-Digital-Asset-Regulation" target="_blank" rel="noopener">Orrick on the CLARITY Act</a>; <a href="https://www.coingecko.com/en/api/reports/institutionalizing-digital-fiat-oct-2026" target="_blank" rel="noopener">CoinGecko on stablecoins</a>; <a href="https://digitalchamber.org/1-year-genius-anniversary/" target="_blank" rel="noopener">Digital Chamber</a>.</li>
+    <li>Strategy and MSCI: <a href="https://bitcoinmagazine.com/markets/msci-removes-strategy-mstr-usa-index" target="_blank" rel="noopener">Bitcoin Magazine</a>; <a href="https://cryptobriefing.com/strategy-bitcoin-holdings-msci-index-removal/" target="_blank" rel="noopener">Crypto Briefing</a>.</li>
+    <li>Correlations: <a href="https://crypto.news/bitcoin-trading-like-tech-stock-not-gold/" target="_blank" rel="noopener">crypto.news</a>; <a href="https://www.gate.com/post/status/22078405" target="_blank" rel="noopener">Gate</a>; <a href="https://en.cryptonomist.ch/2026/09/07/bitcoin-gold-correlation-high/" target="_blank" rel="noopener">Cryptonomist</a>; <a href="https://cryptoslate.com/bitcoin-is-not-acting-like-digital-gold-because-real-gold-and-usd-correlations-collapsed-toward-zero/" target="_blank" rel="noopener">CryptoSlate</a>.</li>
+    <li>Ethereum: <a href="https://decrypt.co/355341/blackrock-ethereum-anchoring-wall-street-tokenization-race?amp=1" target="_blank" rel="noopener">Decrypt</a>; <a href="https://theblock.co/news/ecosystems/2026-08-12-ethereum-staking-climbs-34-proposal-targets-validator-rewards-eth-treasury-firm-yields-411312" target="_blank" rel="noopener">The Block</a>; <a href="https://stock3.com/news/ethereum-staking-rekord-warum-die-rendite-trotzdem-schrumpft-17347356" target="_blank" rel="noopener">stock3</a>; <a href="https://beincrypto.com/institutional-double-down-on-ethereum-staking" target="_blank" rel="noopener">BeInCrypto</a>.</li>
+    <li>Central banks and crypto: <a href="https://www.theblock.co/news/macro/2026-04-29-this-is-the-future-czech-central-bank-governor-makes-case-for-bitcoin-in-sovereign-reserves-399330" target="_blank" rel="noopener">The Block</a>; <a href="https://www.cnb.cz/en/economic-research/cnb-lab/digital-assets-pilot/" target="_blank" rel="noopener">Czech National Bank</a>; <a href="https://fortune.com/2025/11/13/czech-central-bank-buys-1-million-in-bitcoin-and-other-cryptocurrencies/" target="_blank" rel="noopener">Fortune</a>; gold buying: <a href="https://www.gold.org/goldhub/research/gold-demand-trends/gold-demand-trends-q3-2026/central-banks" target="_blank" rel="noopener">World Gold Council, Gold Demand Trends Q3 2026</a>.</li>
+    <li>Crypto Fear &amp; Greed Index: alternative.me, 4 and 5 December 2026. FOMC 8&ndash;9 December: <a href="https://www.federalreserve.gov/newsevents/2026-december.htm" target="_blank" rel="noopener">Federal Reserve</a>; November CPI on 10 December: <a href="https://www.financecalendar.com/event/us-cpi-report-december-2026/" target="_blank" rel="noopener">Finance Calendar</a>.</li>
+    <li>Prices and charts: Yahoo Finance weekly closes (BTC-USD, ETH-USD, COMEX gold futures GC=F) since January 2020; Fibonacci anchors from Binance BTC/USD and ETH/USD via Investing.com; charts by DecisionFramework. Gold close and real-yield estimate: DecisionFramework desk.</li>
+  </ul>
+  <p style="margin-top:28px"><a class="button" href="/real-rates-and-the-dollar.html">Real rates &amp; the dollar &rarr;</a> <a class="button" href="/norway-fund-no-gold.html">The fund that owns no gold &rarr;</a> <a class="button" href="/insights-and-partners.html#analyses">&larr; Insights</a></p>
+</main>
+<footer><div class="wrap">&copy; 2026 Filip Allaert &middot; <a href="mailto:DecisionFramework@telenet.be">Contact</a></div><!-- risk-disclosures -->
+<div class="risk-disclosures" style="flex-basis:100%;width:100%;max-width:1100px;margin:18px auto 0;padding:14px 20px 0;border-top:1px solid rgba(128,128,128,.25);font:11.5px/1.55 Arial,sans-serif;opacity:.8;text-align:left">
+<p style="margin:0 0 8px"><strong>Futures Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one&rsquo;s financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results.</p>
+<p style="margin:0 0 8px"><strong>CFTC Rule 4.41 &ndash; Hypothetical Performance Disclosure:</strong> Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown.</p>
+<p style="margin:0"><a href="/disclosures.html">Full risk disclosures</a></p>
+</div>
+</footer>
+</body>
+</html>
