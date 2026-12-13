@@ -129,7 +129,7 @@ svg .b08{fill:#6f8fb3}svg .b22{fill:#c6a15b}.legend .b08{background:#6f8fb3}.leg
 
   <h2>What is already in the price</h2>
   <div class="odds">
-    <div class="od"><div class="lab">Fed hike on 9 December</div><div class="n" id="fed-n">76.8<small>%</small></div><div class="bar"><i id="fed-bar" style="width:76.8%"></i></div><p id="fed-p">CME FedWatch, after the October jobs report (Friday 6 November): payrolls +165,000, about 2.5 times the forecast. Logged event by event on the desk&rsquo;s <a href="https://desk.decisionframework.online/dollar-balance#hike-odds">hike tracker</a>.</p></div>
+    <div class="od"><div class="lab">Fed hike on 9 December</div><div class="n" id="fed-n">76.8<small>%</small></div><div class="bar"><i id="fed-bar" style="width:76.8%"></i></div><p id="fed-p">CME FedWatch, after the October jobs report (Friday 6 November): payrolls +165,000, about 2.5 times the forecast. Logged event by event on the desk&rsquo;s <a href="https://desk.decisionframework.online/">hike tracker</a>.</p></div>
     <div class="od"><div class="lab">ECB hike on 17 December</div><div class="n">72<small>%</small></div><div class="bar"><i style="width:72%"></i></div><p>Market pricing reported on 6 November, after euro-area inflation rose to 4.0% in October. Core is only 2.5%; energy is up 20.8% on the year.</p></div>
   </div>
   <div class="chain">With both near three in four, a hike is the expected case for both. The surprise, and the bigger move, is a <strong>hold</strong>.</div>
@@ -190,10 +190,10 @@ svg .b08{fill:#6f8fb3}svg .b22{fill:#c6a15b}.legend .b08{background:#6f8fb3}.leg
     if(ms<=0){ v.innerHTML='Decided<small>see the desk</small>'; return; }
     var d=Math.floor(ms/864e5), h=Math.floor(ms%864e5/36e5); v.innerHTML=d+'<small>days</small> '+h+'<small>h</small>'; }); }
   tick(); setInterval(tick,60000);
-  fetch('https://desk.decisionframework.online/data/fed-odds-dec.json',{cache:'no-store'}).then(function(r){return r.json();}).then(function(o){
+  fetch('https://desk.decisionframework.online/',{cache:'no-store'}).then(function(r){return r.json();}).then(function(o){
     var p=o.points[o.points.length-1]; if(!p) return;
     document.getElementById('fed-n').innerHTML=p.odds+'<small>%</small>'; document.getElementById('fed-bar').style.width=p.odds+'%';
-    document.getElementById('fed-p').innerHTML='CME FedWatch, latest logged: '+p.label+'. Every step is on the desk&rsquo;s <a href="https://desk.decisionframework.online/dollar-balance#hike-odds">hike tracker</a>.';
+    document.getElementById('fed-p').innerHTML='CME FedWatch, latest logged: '+p.label+'. Every step is on the desk&rsquo;s <a href="https://desk.decisionframework.online/">hike tracker</a>.';
   }).catch(function(){});
 })();
 </script>
