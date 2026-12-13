@@ -9,9 +9,9 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#111214">
-<meta name="description" content="Private Client: free with your email. Today's Asia briefing on gold and silver, the morning Shanghai and India gold premiums, one full desk note every week, and a window into the DecisionFramework desk.">
+<meta name="description" content="Private Client: the end-of-day Gold Confidence Index, the session headlines and the DecisionFramework Brief by email. Institutional access opens in 2027.">
 <meta property="og:title" content="Private Client | DecisionFramework">
-<meta property="og:description" content="Free with your email: today's Asia briefing, the morning gold premiums and a window into the desk.">
+<meta property="og:description" content="The end-of-day Gold Confidence Index and the 2027 waiting list for institutional access.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://decisionframework.online/private-client.html">
 <meta property="og:site_name" content="DecisionFramework">
@@ -132,181 +132,78 @@ footer{margin-top:70px;padding:28px 0;border-top:1px solid var(--line);font:13px
 <script src="/tier.js?v=20261122" defer></script>
 </head>
 <body data-tier-prompt="off">
-
+<style>
+.gci{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-top:10px}
+.card{border:1px solid var(--line);background:linear-gradient(180deg,rgba(198,161,91,.10),rgba(198,161,91,.02));padding:26px 28px}
+.card h3{font-weight:400;font-size:1.3rem;margin:8px 0}.card p{color:var(--muted);margin:0 0 14px}
+.score{font-size:clamp(3.6rem,10vw,6rem);line-height:1;color:var(--light)}.lbl{font:600 19px Arial,sans-serif;margin-top:6px}
+.meta{font:13px Arial,sans-serif;color:var(--muted);margin-top:8px}
+.wr{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.three{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:16px}
+.btn{display:block;text-align:center;padding:15px 18px;font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;border:2px solid var(--light);color:var(--light)}
+.btn.main{background:linear-gradient(180deg,#e2c887,#c6a15b);color:#16150f;font-size:16px;padding:18px}
+.big{font-size:2.3rem;color:var(--light);line-height:1}
+form.nl{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}form.nl input{flex:1;min-width:220px;padding:14px;font:16px Arial;background:#111214;color:var(--text);border:1px solid var(--line)}
+form.nl button{padding:14px 22px;background:var(--gold);border:0;color:#111214;font:700 13px Arial;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
+@media(max-width:760px){.gci,.wr,.three{grid-template-columns:1fr}}
+</style>
 <nav class="wrap" aria-label="Main navigation">
   <a href="/" style="color:var(--text)">DecisionFramework.online</a>
-  <span class="links"><a href="/insights-and-partners.html#analyses">Insights</a><a href="/private-client.html">Private Client</a><a href="https://desk.decisionframework.online/">The Desk</a><a href="/toolkit.html">Trader&rsquo;s toolkit</a><a href="/license/">Activate licence</a></span>
+  <span class="links"><a href="/insights-and-partners.html#analyses">Insights</a><a href="/private-client.html">Private Client</a><a href="https://desk.decisionframework.online/">Gold Confidence Index</a><a href="/toolkit.html">Trader&rsquo;s toolkit</a><a href="/license/">Activate licence</a></span>
 </nav>
-
 <header class="wrap">
   <div class="seal" aria-hidden="true">&#10022;</div>
-  <div class="eyebrow">Private Client &middot; free with your email</div>
-  <h1>A window <em>into the desk.</em></h1>
-  <p class="sub">Every morning: what gold and silver did in Asia, and the Shanghai and India premiums. Every week: one full desk note. And a clear view of everything the desk holds behind its doors.</p>
-  <div class="state" id="state"></div>
+  <div class="eyebrow">Private Client</div>
+  <h1>One reading of gold, <em>every trading day.</em></h1>
+  <p class="sub">The Gold Confidence Index at the end of each day, the headline of each session, and the DecisionFramework Brief by email.</p>
   <div class="rule"></div>
 </header>
-
 <main class="wrap">
-
-  <section aria-labelledby="h-today">
-    <div class="h-sec"><h2 id="h-today">Today</h2><span class="when" id="today-when"></span></div>
-    <div class="today" id="today">
-      <div class="panel locked"><div class="k">Asia Overnight</div><h3>What gold and silver did while Europe slept</h3><div class="wb" style="min-height:120px;border:0;padding:0;background:none"><div class="blur"></div><div class="blur"></div></div><div class="veil"><a href="#state">&#9889; Open free</a></div></div>
-      <div class="panel locked prem"><div class="k">Morning premiums</div><div class="v">&middot;&middot;&middot;</div><div class="s">Shanghai &middot; India (IBJA, ex-duty)</div><div class="veil"><a href="#state">&#9889; Open free</a></div></div>
+  <section aria-labelledby="h-gci">
+    <h2 id="h-gci">Today&rsquo;s reading</h2>
+    <div class="gci">
+      <div class="card"><div class="eyebrow">Gold Confidence Index &middot; core</div><div class="score" id="core">&hellip;</div><div class="lbl" id="coreL"></div><div class="meta" id="coreM"></div></div>
+      <div class="card"><div class="eyebrow">Engine v2 &middot; live test</div><div class="score" style="font-size:clamp(2.6rem,7vw,4rem)" id="v2">&hellip;</div><div class="lbl" id="v2L"></div><p class="meta"><a href="https://desk.decisionframework.online/">See the full record &rarr;</a></p></div>
     </div>
   </section>
-
-  <section aria-labelledby="h-win">
-    <div class="h-sec"><h2 id="h-win">On the desk right now</h2><span class="when">Members only</span></div>
-    <p class="lead">The same boxes, in the same order, as on the desk. You see what moved; members see why, and what to do about it.</p>
-    <div class="win" id="win"></div>
+  <section aria-labelledby="h-wr">
+    <h2 id="h-wr">The three sessions</h2>
+    <div class="wr" id="wr"></div>
   </section>
-
-  <section aria-labelledby="h-box">
-    <div class="h-sec"><h2 id="h-box">Box of the week</h2><span class="when">Open in full &middot; changes every Monday</span></div>
-    <div class="panel note locked" id="box" style="margin-top:18px"><div class="k">From the desk</div><h3>One full desk note, every week</h3><div class="blur" style="height:80px"></div><div class="veil"><a href="#state">&#9889; Open free</a></div></div>
-  </section>
-
-  <section aria-labelledby="h-yday">
-    <div class="h-sec"><h2 id="h-yday">Yesterday on the desk</h2><span class="when">Delayed &middot; members read it live</span></div>
-    <div class="panel note locked" id="yday" style="margin-top:18px"><div class="k">US Close</div><h3>The full US session, as members read it last night</h3><div class="blur" style="height:80px"></div><div class="veil"><a href="#state">&#9889; Open free</a></div></div>
-  </section>
-
-  <section class="price" id="desk-access" aria-labelledby="h-price">
-    <span class="bigbadge">Private Client &rarr; the full desk</span>
-    <h2 id="h-price">Ready for the whole desk?</h2>
-    <table class="cmp">
-      <tr><th></th><th>Private Client &middot; free</th><th>The Desk &middot; members</th></tr>
-      <tr><td>Asia Overnight</td><td>Headline and first points</td><td class="y">In full, with levels and &ldquo;what bonds said&rdquo;</td></tr>
-      <tr><td>Shanghai &amp; India premiums</td><td>Today&rsquo;s figure</td><td class="y">History, chart and the reading</td></tr>
-      <tr><td>Europe Midday &amp; US Close</td><td>Yesterday, delayed</td><td class="y">Live, the same day</td></tr>
-      <tr><td>Protection Map, Levels Watch, Hormuz, Watches</td><td>Headlines only</td><td class="y">Everything, live</td></tr>
-      <tr><td>Sunday Weather Report</td><td>&mdash;</td><td class="y">The full PDF every week</td></tr>
-      <tr><td>Gold Pulse app &amp; Session Clock</td><td>&mdash;</td><td class="y">Included</td></tr>
-    </table>
-    <div class="get" style="margin-top:30px">
-      <div>
-        <h3 class="gh">One key opens it all</h3>
-        <p class="bn" style="font-size:15px">Your licence key arrives with the Payhip receipt. Enter it once on the desk and every page opens on that device.</p>
-      </div>
-      <div class="buys"><a class="buy best" href="mailto:DecisionFramework@telenet.be?subject=Waiting%20list%20%E2%80%93%20GCI%20institutional%20access%202027&amp;body=Firm%3A%0AName%20and%20role%3A%0AHow%20you%20would%20use%20the%20index%3A%0A" style="font-size:17px"><span class="flag">2027</span>&#9654; Join the waiting list<small>Institutional access to the Gold Confidence Index &middot; limited places</small></a></div>
+  <section aria-labelledby="h-work">
+    <h2 id="h-work">Work with the index</h2>
+    <div class="three">
+      <div class="card"><div class="eyebrow">Institutional access &middot; opening 2027</div><h3>Live readings, the full record and the engine behind it</h3><p>For funds, banks, data vendors and product issuers. Places for the first design partners are limited.</p><a class="btn main" href="mailto:DecisionFramework@telenet.be?subject=Waiting%20list%20%E2%80%93%20GCI%20institutional%20access%202027&amp;body=Firm%3A%0AName%20and%20role%3A%0AHow%20you%20would%20use%20the%20index%3A%0A">&#9654; Join the 2027 waiting list</a></div>
+      <div class="card"><div class="eyebrow">Founding Supporter</div><div class="big">&euro;199<span style="font-size:1rem;color:var(--muted)"> / year</span></div><p style="margin-top:12px">Back an independent gold index: your name on the supporters wall and a monthly letter.</p><a class="btn" href="https://payhip.com/order?link=yDxR5">Become a supporter</a></div>
+      <div class="card"><div class="eyebrow">Founder call</div><div class="big">&euro;500<span style="font-size:1rem;color:var(--muted)"> / hour</span></div><p style="margin-top:12px">One hour with Filip Allaert on gold market structure and the index. Not investment advice.</p><a class="btn" href="https://payhip.com/b/IeqNx">Request a call</a></div>
     </div>
   </section>
-
-  <section class="reg" id="register" aria-labelledby="h-reg">
-    <div>
-      <h2 id="h-reg">Claim founding-reader status</h2>
-      <p class="lead">Your licence code of <em>The Gold Investor</em> is your key. Pre-register it now and you become a founding reader.</p>
-      <ol>
-        <li><b style="color:var(--text);font-weight:normal">Founding rate.</b> Your first 12 months at &euro;144 instead of &euro;199.</li>
-      </ol>
-      <p class="small" style="margin-top:18px">One code is one founding seat. Enter the code from your purchase email and confirm your email address when the confirmation arrives. Haven't activated your book yet? <a href="/license/">Activate it here</a> first. No code yet? <a href="/#get-the-book">Get the book</a>, or <a href="/license-order/">licence it for a team</a>.</p>
-    </div>
-    <form id="pre" novalidate>
-      <div style="display:grid;gap:6px"><label for="code">Licence code</label><input id="code" name="code" autocomplete="off" spellcheck="false" placeholder="Your licence code" required></div>
-      <div style="display:grid;gap:6px"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></div>
-      <button type="submit" id="btn">Claim my founding seat</button>
-      <p class="msg" id="msg" role="status" aria-live="polite"></p>
-      <p class="small">We check every code against our licence records before access is granted. You'll also receive the DecisionFramework Brief by email; unsubscribe anytime.</p>
-    </form>
+  <section aria-labelledby="h-nl">
+    <h2 id="h-nl">The DecisionFramework Brief</h2>
+    <p class="lead">The Sunday Weather Report and the week&rsquo;s analyses, by email. Free; unsubscribe anytime.</p>
+    <form class="nl" id="nl" novalidate><input id="em" type="email" autocomplete="email" placeholder="you@example.com" required aria-label="Email address"><button type="submit" id="nb">Subscribe free</button></form>
+    <p class="meta" id="nm" role="status" aria-live="polite"></p>
   </section>
-
 </main>
-
 <footer>
-  <div class="wrap">&copy; 2026 Filip Allaert &middot; <a href="mailto:DecisionFramework@telenet.be">DecisionFramework@telenet.be</a> &middot; Educational content to support your own research and decisions. Not financial advice.</div>
-  <div class="wrap" style="font:12px/1.6 Arial,Helvetica,sans-serif;color:#9f988b;margin-top:10px">Disclaimer: the indicators, data and commentary on the DecisionFramework desk, including Gold Pulse, are for information and education only. They are not investment advice, not a recommendation to buy or sell any metal, security or currency, and not an offer of any financial product. Data comes from third-party sources and can be delayed or wrong; past patterns do not guarantee future results. Make your own decisions, or consult a licensed adviser.</div>
-<!-- risk-disclosures -->
-<div class="risk-disclosures" style="flex-basis:100%;width:100%;max-width:1100px;margin:18px auto 0;padding:14px 20px 0;border-top:1px solid rgba(128,128,128,.25);font:11.5px/1.55 Arial,sans-serif;opacity:.8;text-align:left">
-<p style="margin:0 0 8px"><strong>Futures Risk Disclosure:</strong> Futures and forex trading contains substantial risk and is not for every investor. An investor could potentially lose all or more than the initial investment. Risk capital is money that can be lost without jeopardizing one&rsquo;s financial security or lifestyle. Only risk capital should be used for trading and only those with sufficient risk capital should consider trading. Past performance is not necessarily indicative of future results.</p>
-<p style="margin:0 0 8px"><strong>CFTC Rule 4.41 &ndash; Hypothetical Performance Disclosure:</strong> Hypothetical or simulated performance results have certain limitations. Unlike an actual performance record, simulated results do not represent actual trading. Also, since the trades have not been executed, the results may have under- or over-compensated for the impact, if any, of certain market factors, such as lack of liquidity. Simulated trading programs in general are also subject to the fact that they are designed with the benefit of hindsight. No representation is being made that any account will or is likely to achieve profit or losses similar to those shown.</p>
-<p style="margin:0"><a href="/disclosures.html">Full risk disclosures</a></p>
-</div>
+  <div class="wrap">&copy; 2026 Filip Allaert &middot; <a href="mailto:DecisionFramework@telenet.be">DecisionFramework@telenet.be</a> &middot; The Gold Confidence Index describes conditions. It is not investment advice and not a call to buy or sell any metal. <a href="/disclosures.html">Full risk disclosures</a></div>
 </footer>
-
 <script>
 (function(){
-  var form = document.getElementById('pre'), msg = document.getElementById('msg'), btn = document.getElementById('btn');
-  var code = document.getElementById('code'), email = document.getElementById('email');
-  code.addEventListener('input', function(){ var p = code.selectionStart; code.value = code.value.toUpperCase().replace(/\s+/g, ''); try { code.setSelectionRange(p, p); } catch (e) {} });
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    msg.className = 'msg'; msg.textContent = '';
-    var c = code.value.trim().toUpperCase(), m = email.value.trim();
-    if (c.length < 6){ msg.className = 'msg err'; msg.textContent = 'Please enter the full licence code from your purchase email.'; code.focus(); return; }
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){ msg.className = 'msg err'; msg.textContent = 'Please enter a valid email address.'; email.focus(); return; }
-    var fd = new FormData();
-    fd.append('email_address', m);
-    fd.append('fields[license_code]', c);
-    fd.append('fields[client_preregistration]', 'yes');
-    fd.append('referrer', document.referrer || '');
-    fd.append('host', location.href);
-    fd.append('user', (window.crypto && crypto.randomUUID) ? crypto.randomUUID() : String(Date.now()));
-    fd.append('ckjs_version', '6');
-    btn.disabled = true; var old = btn.textContent; btn.textContent = 'Claiming…';
-    fetch('https://app.kit.com/forms/10000249/subscriptions', { method: 'POST', body: fd, headers: { 'Accept': 'application/json', 'X-CKJS-Version': '6' } })
-      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(d){ return { ok: r.ok, d: d }; }); })
-      .then(function(res){
-        if (res.ok && (!res.d.status || res.d.status === 'success')){
-          form.querySelectorAll('input,button,label').forEach(function(x){ x.style.display = 'none'; });
-          msg.textContent = 'Your founding seat is reserved. Check your inbox and confirm your email address. No email within a few minutes? Look in your spam or junk folder, and add hello@decisionframework.online to your contacts. Your founding code and rate arrive by email.';
-        } else {
-          btn.disabled = false; btn.textContent = old; msg.className = 'msg err';
-          msg.textContent = (res.d && res.d.errors && res.d.errors.messages && res.d.errors.messages.join(' ')) || 'Something went wrong. Please check your details and try again.';
-        }
-      })
-      .catch(function(){ btn.disabled = false; btn.textContent = old; msg.className = 'msg err'; msg.textContent = 'Connection problem. Please try again in a moment.'; });
-  });
+var sign=function(v){return v==null?'\u2013':(v>0?'+':v<0?'\u2212':'')+Math.abs(v)};
+var band=function(v){return v>=40?'Strong tailwind':v>=15?'Tailwind':v>-15?'Balanced':v>-40?'Headwind':'Strong headwind'};
+var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+fetch('https://desk.decisionframework.online/api/public').then(function(r){return r.json()}).then(function(d){
+ if(d.core){document.getElementById('core').textContent=sign(d.core.score);document.getElementById('coreL').textContent=d.core.label||band(d.core.score);document.getElementById('coreM').textContent='After the US close, '+new Date(d.core.date+'T12:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});}
+ if(d.v2){document.getElementById('v2').textContent=sign(d.v2.score);document.getElementById('v2L').textContent=band(d.v2.score);}
+ document.getElementById('wr').innerHTML=(d.wraps||[]).map(function(w){return '<div class="card"><div class="eyebrow">'+esc(w.session)+' &middot; '+esc(w.date)+'</div><h3>'+esc(w.title)+'</h3></div>'}).join('');
+}).catch(function(){document.getElementById('core').textContent='\u2013';});
+var f=document.getElementById('nl'),em=document.getElementById('em'),nm=document.getElementById('nm'),nb=document.getElementById('nb');
+f.addEventListener('submit',function(e){e.preventDefault();var m=em.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){nm.textContent='Please enter a valid email address.';return;}
+ var fd=new FormData();fd.append('email_address',m);fd.append('referrer',document.referrer||'');fd.append('host',location.href);fd.append('ckjs_version','6');
+ nb.disabled=true;fetch('https://app.kit.com/forms/10000249/subscriptions',{method:'POST',body:fd,headers:{'Accept':'application/json','X-CKJS-Version':'6'}})
+ .then(function(){nm.textContent='Thank you. Check your inbox to confirm your subscription.';}).catch(function(){nm.textContent='Something went wrong. Please try again.';nb.disabled=false;});});
 })();
 </script>
-
-
-<script>
-(function(){
-  var DESK='https://desk.decisionframework.online';
-  var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});};
-  var q=new URLSearchParams(location.search);
-  var state=document.getElementById('state');
-  var BOXES=['Europe Midday','US Close','The Protection Map','The Sunday Weather Report','Inflation board & hike odds','Levels Watch','Hormuz Tracker','Metals Watch','Risk Watch','Crack Spreads','Europe Diesel Pulse','Session Clock','Gold Pulse app'];
-  function winHtml(list,signed){return list.map(function(b){return '<a class="wb" href="'+(signed?esc(b.href):'#state')+'"><span class="lock">&#128274; Desk</span><div class="t">'+esc(b.title)+'</div>'+(b.updated?'<div class="u">Updated '+esc(b.updated)+'</div>':'<div class="u">Members only</div>')+(signed&&b.hint?'<div class="h">'+esc(b.hint)+'</div>':'')+'<div class="blur"></div></a>';}).join('');}
-  document.getElementById('win').innerHTML=winHtml(BOXES.map(function(t){return {title:t};}),false);
-  function noteHtml(n,label){if(!n)return '';return '<div class="k">'+esc(label||n.kind)+(n.day?' &middot; '+esc(n.day):'')+'</div><h3>'+esc(n.title)+'</h3>'+(n.paragraphs||[]).map(function(p){return '<p>'+esc(p)+'</p>';}).join('')+(n.timeline&&n.timeline.length?'<ul class="tl">'+n.timeline.map(function(t){return '<li><span>'+esc(t.time)+'</span>'+esc(t.text)+'</li>';}).join('')+'</ul>':'');}
-  function fmt(v,p){if(v==null)return '&middot;&middot;&middot;';var s=(v>0?'+':'')+Number(v).toFixed(2);return '$'+s+(p!=null?' <span class="s">('+(p>0?'+':'')+Number(p).toFixed(2)+'%)</span>':'');}
-
-  function anon(){
-    DFClient.addCss();
-    var note=q.get('link')==='expired'?'<p class="dft-m err" style="margin:0 0 12px">That sign-in link has expired or was already used. Enter your email for a new one.</p>':'';
-    state.innerHTML='<div class="dft-box"><span class="dft-badge">Private Client &middot; free</span><div class="dft-h">Open it with <em>just your email</em></div>'+note+DFClient.formHtml()+'</div>';
-    DFClient.wire(state.querySelector('form'));
-  }
-  function signed(t){
-    var who=t.tier>=2?'You have <b>full desk access</b>. <a href="'+DESK+'/">Open the desk &rarr;</a>':'Signed in as <b>'+esc(t.email||'')+'</b> &middot; Private Client'+(q.get('welcome')?' &middot; welcome!':'');
-    state.innerHTML='<div class="who">'+who+(t.tier===1?' <button id="out">Sign out</button>':'')+'</div>';
-    (function(){var w=state.querySelector('.who');if(!w)return;var a=new Audio('/audio/alba-welcome-back.mp3');
-      var b=document.createElement('button');b.type='button';b.className='alba-back';b.innerHTML='&#9654; Alba: welcome back';w.appendChild(document.createTextNode(' '));w.appendChild(b);
-      b.onclick=function(){if(a.paused){a.currentTime=0;a.play().catch(function(){});}else a.pause();};
-      var k='df_alba_back',d=new Date().toISOString().slice(0,10),seen='';try{seen=localStorage.getItem(k)||'';}catch(e){}
-      if(seen!==d){var p=a.play();if(p&&p.then)p.then(function(){try{localStorage.setItem(k,d);}catch(e){}}).catch(function(){b.classList.add('pulse');});}
-    })();
-    var o=document.getElementById('out');
-    if(o)o.onclick=function(){fetch(DESK+'/api/client/logout',{method:'POST',credentials:'include'}).finally(function(){location.href='/private-client.html';});};
-    fetch(DESK+'/api/client/brief',{credentials:'include',cache:'no-store'}).then(function(r){return r.ok?r.json():null;}).then(function(b){
-      if(!b)return;
-      var a=b.today, pr=b.premiums||{};
-      document.getElementById('today-when').textContent=a?a.day:'';
-      document.getElementById('today').innerHTML=
-        '<div class="panel"><div class="k">Asia Overnight</div><h3>'+esc(a?a.title:'The Asia briefing arrives by 07:00 Brussels')+'</h3>'+(a?'<p style="color:var(--text)">'+esc(a.lead)+'</p><ul class="tl">'+a.points.map(function(p){return '<li><span>'+esc(p.time)+'</span>'+esc(p.text)+'</li>';}).join('')+'</ul>'+(a.more?'<div class="more">&#128274; '+a.more+' more points, the levels to hold and &ldquo;what bonds said&rdquo; are on the desk. <a href="#desk-access">Open the full briefing &rarr;</a></div>':''):'')+'</div>'+
-        '<div class="panel prem"><div class="k">Morning premiums</div><div><div class="s">Shanghai'+(pr.shanghai?' &middot; '+esc(pr.shanghai.date):'')+'</div><div class="v">'+fmt(pr.shanghai&&pr.shanghai.usd,pr.shanghai&&pr.shanghai.pct)+'</div></div><div><div class="s">India, IBJA ex-duty'+(pr.india?' &middot; '+esc(pr.india.date):'')+'</div><div class="v">'+fmt(pr.india&&pr.india.usd,pr.india&&pr.india.pct)+'</div></div><div class="more">&#128274; The history, the chart and what the premiums say about demand are on the desk.</div></div>';
-      if(b.window)document.getElementById('win').innerHTML=winHtml(b.window,true);
-      var bx=document.getElementById('box');bx.className='panel note';bx.innerHTML=b.boxOfWeek?noteHtml(b.boxOfWeek):'<p>This week&rsquo;s note arrives soon.</p>';
-      var yd=document.getElementById('yday');yd.className='panel note';yd.innerHTML=b.yesterday?noteHtml(b.yesterday):'<p>Yesterday&rsquo;s session arrives soon.</p>';
-    }).catch(function(){});
-  }
-  function start(){ if(!window.DFClient){return setTimeout(start,50);} DFClient.me.then(function(t){ (t&&t.tier>=1)?signed(t):anon(); }); }
-  start();
-})();
-</script>
-<script src="/bf.js?v=20261118" defer></script>
 </body>
 </html>
