@@ -553,7 +553,200 @@
     
     </section>
 
-    <section id="about">
+    <style>
+#moved .wrap{width:min(1100px,calc(100% - 40px));margin:auto}
+#moved .label{color:var(--light);font:12px Arial,sans-serif;letter-spacing:.22em;text-transform:uppercase}
+#moved .btns{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+#moved .button{display:inline-block;padding:12px 22px;border:1px solid var(--gold);color:var(--text);text-decoration:none;font:13px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;transition:.2s}
+#moved .button:hover{background:var(--gold);color:#17120a}
+#moved .button.fill{background:rgba(198,161,91,.14);border-color:var(--light);color:var(--light)}
+#moved .button.fill:hover{background:var(--light);color:#17120a}
+#moved .button.quiet{border-color:var(--line);color:var(--muted)}
+#moved .lead{font-size:1.15rem;color:var(--text);max-width:760px}
+#moved .card{display:flex;flex-direction:column;padding:26px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:inherit;transition:.2s}
+#moved .card:hover{border-color:var(--light);background:#211e18}
+#moved .card h3{margin:10px 0 8px;font-weight:400;font-size:1.4rem;line-height:1.25;color:var(--text)}
+#moved .card p{margin:0 0 14px;font-size:1rem}
+#moved .card .more{margin-top:auto;font:12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--light)}
+#moved .card.big{background:linear-gradient(120deg,#302719,#1b1b1d);border-color:var(--gold)}
+#moved .card.big h3{font-size:clamp(1.7rem,3vw,2.3rem)}
+#moved .ind.big{background:transparent;border-color:rgba(198,161,91,.3)}
+#moved .ind.big .w{height:260px}
+#moved .rules{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:26px}
+#moved .rule{display:grid;grid-template-columns:44px 1fr auto;gap:14px;align-items:baseline;padding:16px 18px;background:var(--surface);border:1px solid var(--line);text-decoration:none;color:var(--muted);transition:.2s}
+#moved .rule:hover{border-color:var(--light);background:#211e18}
+#moved .rule .n{font:13px Arial,sans-serif;letter-spacing:.1em;color:var(--light)}
+#moved .rule .rt{font-size:.98rem;line-height:1.55}
+#moved .rule .rt strong{color:var(--text);font-weight:400}
+#moved .rule .rg{font:11px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--light);white-space:nowrap}
+#moved .rule:first-child{grid-column:1/-1;background:linear-gradient(120deg,#302719,#1b1b1d);border-color:var(--gold)}
+@media(max-width:900px){#moved .rules{grid-template-columns:1fr}
+#moved .rule{grid-template-columns:36px 1fr}
+#moved .rule .rg{grid-column:2}}
+#moved .dealers{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:22px;margin:28px 0 18px;padding:26px;background:linear-gradient(120deg,#302719,#1b1b1d);border:1px solid var(--gold)}
+#moved .dealers h3{margin:10px 0 10px;line-height:1.25;font-weight:400;font-size:clamp(1.5rem,3vw,2rem);color:var(--text)}
+#moved .dealers p{margin:0 0 18px}
+#moved .rchips{display:grid;grid-template-columns:1fr 1fr;gap:10px;align-content:center}
+#moved .rchip{display:flex;justify-content:space-between;align-items:baseline;padding:14px 16px;background:rgba(17,18,20,.55);border:1px solid var(--line);text-decoration:none;color:var(--text);transition:.2s}
+#moved .rchip:hover{border-color:var(--light);background:#211e18}
+#moved .rchip span{font-size:1rem}
+#moved .rchip b{font:13px Arial,sans-serif;letter-spacing:.08em;color:var(--light)}
+@media(max-width:900px){#moved .dealers{grid-template-columns:1fr}}
+@media(max-width:600px){#moved .dealers{padding:20px}
+#moved .rchips{grid-template-columns:1fr}}
+#moved .journey{counter-reset:q;display:grid;gap:14px;margin-top:28px}
+#moved .q{display:grid;grid-template-columns:70px 1fr auto;gap:20px;align-items:center;padding:22px 26px;background:var(--surface);border:1px solid var(--line)}
+#moved .q::before{counter-increment:q;content:"0" counter(q);font-size:2rem;color:var(--gold);line-height:1}
+#moved .q h3{margin:0 0 4px;font-weight:400;font-size:1.35rem;color:var(--text)}
+#moved .q p{margin:0;font-size:.98rem}
+#moved .q .go{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+#moved .split{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+#moved .door{padding:32px;border:1px solid var(--line);background:var(--surface)}
+#moved .door h3{margin:10px 0;font-weight:400;font-size:1.8rem;color:var(--text)}
+#moved .door ul{color:var(--muted);padding-left:20px;margin:0 0 22px}
+#moved .door li{margin-bottom:6px}
+#moved .book{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:30px;align-items:center;padding:36px;background:linear-gradient(120deg,#2a2217,#1b1b1d);border:1px solid var(--gold)}
+#moved .book h2{margin-top:10px}
+#moved .book .side{display:flex;flex-direction:column;gap:10px;min-width:240px}
+#moved .book .side .button{text-align:center}
+#moved footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:900px){#moved .feature,#moved .split,#moved .two,#moved .book{grid-template-columns:1fr}
+#moved .grid3{grid-template-columns:1fr 1fr}
+#moved .grid4{grid-template-columns:1fr 1fr}
+#moved .q{grid-template-columns:50px 1fr}
+#moved .q .go{grid-column:1/-1;justify-content:flex-start}}
+@media(max-width:600px){#moved .wrap{width:calc(100% - 28px)}
+#moved .grid3,#moved .grid4{grid-template-columns:1fr}
+#moved nav.top{flex-direction:column;align-items:flex-start}
+#moved header.hero{padding:70px 0 60px}
+#moved .book{padding:24px}
+#moved .door{padding:24px}}
+#moved .button.alba{background:linear-gradient(180deg,#e2c887,#c6a15b);color:#17120a;border-color:#f1eadb;font-weight:700;font-size:1.05rem;padding:14px 22px;letter-spacing:.04em;box-shadow:0 0 0 3px rgba(226,200,135,.25),0 6px 18px rgba(198,161,91,.4);cursor:pointer}
+#moved .button.alba .sub{display:block;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.06em;color:#3a2a0c;margin-top:2px;text-transform:none}
+#moved .button.alba.on{background:#17120a;color:var(--light)}
+#moved .button.alba.on .sub{color:var(--muted)}
+#moved .button.lucky{background:linear-gradient(180deg,#d4202f,#a50f1c);color:#ffe08a;border:1px solid #e2c887;font-weight:700;letter-spacing:.04em;box-shadow:0 0 0 3px rgba(212,32,47,.18),0 6px 18px rgba(165,15,28,.35)}
+#moved .button.lucky:hover{background:linear-gradient(180deg,#e52a3a,#b5121f);color:#fff2c4}
+#moved .button.lucky .sub{display:block;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.06em;color:#ffd36a;margin-top:2px}
+#moved .button.lucky.big{font-size:1.05rem;padding:14px 22px}
+</style>
+<style>#moved .dealers-text a,#moved p a{color:var(--light)}</style>
+<div id="moved">
+<section id="rules">
+    <div class="wrap">
+      <div class="label">How we read the market</div>
+      <h2>A trader&rsquo;s rules.</h2>
+      <p class="lead">Short rules behind the analysis on this site. Each one links to the piece that explains it.</p>
+      <div class="rules">
+        <a class="rule" href="/real-rates-and-the-dollar.html"><span class="n">01</span><span class="rt"><strong>Watch the real rate first.</strong> The TIPS yield is what it costs to hold cash instead of gold. Start every gold view here.</span><span class="rg">Live panel &rarr;</span></a>
+        <a class="rule" href="/oil-curve-expiry-week.html"><span class="n">02</span><span class="rt"><strong>Oil is a curve, not a price.</strong> Every delivery month has its own price. The shape of the curve says more than the headline.</span><span class="rg">Read why &rarr;</span></a>
+        <a class="rule" href="/oil-curve-expiry-week.html"><span class="n">03</span><span class="rt"><strong>Compare like with like.</strong> Same month, same market, same day. Otherwise a spread can &ldquo;move&rdquo; without anything happening.</span><span class="rg">Read why &rarr;</span></a>
+        <a class="rule" href="/gold-three-prices.html"><span class="n">04</span><span class="rt"><strong>Gold has three prices.</strong> London, New York and Shanghai. When they disagree, the gap tells you who is really buying.</span><span class="rg">Read why &rarr;</span></a>
+        <a class="rule" href="/gold-three-prices.html"><span class="n">05</span><span class="rt"><strong>Metal or money?</strong> Physical buying builds a floor. Leveraged buying can leave in a day. Know which one drives the price.</span><span class="rg">Read why &rarr;</span></a>
+        <a class="rule" href="/china-took-the-leverage-out.html"><span class="n">06</span><span class="rt"><strong>Name your instrument.</strong> Price exposure is not ownership. Ask what a 30% fall would do to what you actually hold.</span><span class="rg">Read why &rarr;</span></a>
+        <a class="rule" href="/could-europe-take-your-gold.html"><span class="n">07</span><span class="rt"><strong>Where it sits decides your exposure.</strong> A custodian inside the jurisdiction only needs a letter. Spread custody on purpose.</span><span class="rg">Read why &rarr;</span></a>
+      </div>
+    </div>
+  </section>
+<section id="decisions">
+    <div class="wrap">
+      <div class="label">The decision framework</div>
+      <h2>Every gold decision runs through five questions.</h2>
+      <p class="lead">Start where you are. Each question leads to the analysis and tools that help you answer it for yourself.</p>
+      
+      <div class="journey">
+        <div class="q"><div><h3>Why gold, and why now?</h3><p>Real rates, the dollar, confidence in money and central banks.</p></div>
+          <div class="go"><a class="button quiet" href="/insights-and-partners.html#analyses">Insights</a><a class="button quiet" href="/real-rates-and-the-dollar.html">Indicators</a></div></div>
+        <div class="q"><div><h3>How much, and when?</h3><p>Position size, timing and risk management: the core of the framework.</p></div>
+          <div class="go"><a class="button quiet" href="/framework/#content">The framework</a><a class="button quiet" href="/commodity-etf-guide.html">Charts &amp; timing</a></div></div>
+        <div class="q"><div><h3>Physical or financial?</h3><p>Metal you own, or a claim through the financial system. Different risks, different tools.</p></div>
+          <div class="go"><a class="button quiet" href="#physical-or-financial">Compare both</a></div></div>
+        <div class="q"><div><h3>Where do I buy and store it?</h3><p>Established dealers, mints and vaults by region, with what is different in each market.</p></div>
+          <div class="go"><a class="button quiet" href="/dealer-directory.html">Dealer directory</a></div></div>
+        <div class="q"><div><h3>What could go wrong?</h3><p>Confiscation, custody, counterparty and policy risk, and how to spread it.</p></div>
+          <div class="go"><a class="button quiet" href="/could-europe-take-your-gold.html">Confiscation risk</a><a class="button quiet" href="/sovereign-debt-loop.html">Sovereign debt</a></div></div>
+      </div>
+    </div>
+  </section>
+<section id="physical-or-financial">
+    <div class="wrap">
+      <div class="label">Two ways to own it</div>
+      <h2>Physical metal or financial exposure?</h2>
+      <p class="lead">Both give you the price of gold. They fail in different ways, so they are covered separately.</p>
+      <div class="dealers">
+        <div class="dealers-text">
+          <div class="label">Where to buy physical metal</div>
+          <h3>306 dealers, mints and vaults in 44 countries</h3>
+          <p>Established firms only, organised by region, because every market works differently: VAT-free investment gold in the EU, retirement accounts in the US, vault networks in the Gulf and Asia. Free to use, no sign-up.</p>
+          <a class="button fill" href="/dealer-directory.html">Open the dealer directory &rarr;</a>
+        </div>
+        <div class="rchips"><a class="rchip" href="/dealer-directory.html#europe"><span>Europe</span><b>103</b></a><a class="rchip" href="/dealer-directory.html#asia-pacific"><span>Asia-Pacific</span><b>80</b></a><a class="rchip" href="/dealer-directory.html#middle-east"><span>Middle East</span><b>55</b></a><a class="rchip" href="/dealer-directory.html#north-america"><span>North America</span><b>43</b></a><a class="rchip" href="/dealer-directory.html#africa"><span>Africa</span><b>20</b></a><a class="rchip" href="/dealer-directory.html#latin-america"><span>Latin America</span><b>3</b></a></div>
+      </div>
+      <div class="split">
+        <div class="door">
+          <div class="label">Physical metal</div>
+          <h3>Metal you own</h3>
+          <ul><li>Bars and coins at home, or allocated in a vault</li><li>No issuer between you and the metal</li><li>Costs: premiums, storage, insurance, resale spread</li></ul>
+          <a class="button fill" href="/dealer-directory.html">Dealer directory: 300+ firms</a>
+        </div>
+        <div class="door">
+          <div class="label">Financial exposure</div>
+          <h3>A claim, not a bar</h3>
+          <ul><li>ETFs, ETCs and funds, traded like shares</li><li>Easy sector exposure: metals, energy, grains, softs</li><li>Costs: fees, roll costs, issuer and custodian risk</li></ul>
+          <a class="button fill" href="/commodity-etf-guide.html">Commodity ETF guide</a>
+          <a class="button fill" style="margin-top:8px" href="/inflation-deflation-map.html">Inflation or deflation? The protection map</a>
+        </div>
+      </div>
+      <p style="margin-top:22px;padding:18px 20px;border:1px solid var(--line);font-size:1rem"><span style="font:11px Arial;letter-spacing:.16em;text-transform:uppercase;color:var(--light)">A third way &middot; trade it</span><br>Futures with a firm&rsquo;s capital instead of your own. How prop-firm evaluations work, the drawdown rule that fails most traders, and a calculator for gold, silver and oil. <a href="/prop-trading.html">Prop trading, explained by a funded trader &rarr;</a></p>
+    </div>
+  </section>
+<section id="editions">
+    <div class="wrap">
+      <div class="book">
+        <div>
+          <div class="label">The framework behind this site</div>
+          <h2>The Gold Investor</h2>
+          <p class="lead">Book 1 of The Gold Decision Framework: a practical method for building your own gold thesis through market structure, macroeconomics, geopolitics and risk management. It won't tell you what to buy. It helps you decide for yourself.</p>
+        </div>
+        <div class="side">
+          <span id="editions-preview"></span>
+          <a class="button lucky big" href="/free-preview.html">&#127873; FREE BOOK PREVIEW, 33 LANGUAGES</a>
+          <a class="button" href="/the-gold-investor-english-preview.pdf" target="_blank" rel="noopener">English preview (PDF)</a>
+          <a class="button" href="/framework/">About the book</a>
+        </div>
+      </div>
+      <div id="editions-buy" style="scroll-margin-top:20px;margin-top:40px">
+        <div class="label">Get the book</div>
+        <h2 style="margin-bottom:0">Which one fits you?</h2>
+      <div class="getbook">
+        <a class="path main" href="https://payhip.com/buy?link=7GDAe" target="_blank" rel="noopener">
+          <span class="who">For yourself</span>
+          <h3>The book</h3>
+          <p class="price">&euro;38 for the book &middot; &euro;35 for newsletter subscribers</p>
+          <p>The complete book in the language of your choice. Newsletter subscribers save extra.</p>
+          <span class="go">Buy the book &rarr;</span>
+        </a>
+        <a class="path" href="/license-order/">
+          <span class="who">For clients or a team</span>
+          <h3>Bulk licences</h3>
+          <p class="price">From 5 copies &middot; &euro;35 per copy, lower at volume</p>
+          <p>Individual activation codes to hand out. Each recipient picks their own language. Partner Editions with your logo available.</p>
+          <span class="go">See licence packages &rarr;</span>
+        </a>
+        <a class="path star" href="/license/">
+          <span class="who">Already have a code?</span>
+          <h3>Activate your licence</h3>
+          <p class="price">Received a code from a dealer or employer</p>
+          <p>Enter your code, choose your language and download your copy.</p>
+          <span class="go">Activate a code &rarr;</span>
+        </a>
+      </div>
+        <p class="biz" style="margin-top:18px">Dealers and financial firms: licence volume also counts toward <a href="/insights-and-partners.html#country">Country, Regional and Global sponsor status</a>.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<section id="about">
       <div class="container">
         <h2>About the author</h2>
 
