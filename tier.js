@@ -109,6 +109,7 @@
   }
 
   function prompts(tier) {
+    return;   // Dec 2026: no sign-up pop-ups, bars or inline prompts anywhere on the site
     if (tier >= 1 || optOut) return;
     var article = !isHome && document.querySelector('article, [itemtype*="Article"], meta[property="og:type"][content="article"]');
     if (isHome) { modal(); return; }
