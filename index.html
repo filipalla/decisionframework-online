@@ -118,19 +118,27 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--light);outline-offs
 </nav>
 
 <header class="hero wrap">
-  <div class="label">A trader's framework for gold decisions</div>
-  <h1>Decide, don't guess.</h1>
-  <p class="subtitle">Analysis, live indicators and practical tools for owning gold and other commodities, built on the method behind <em>The Gold Decision Framework</em>.</p>
+  <div class="label">The Gold Confidence Index</div>
+  <h1>One reading of gold&rsquo;s conditions.</h1>
+  <p class="subtitle">From &minus;100, strong headwind, to +100, strong tailwind. Published at the end of every trading day; the private record behind it is built after the Asia, Europe and US sessions.</p>
+  <div id="heroGci" style="margin:26px auto 6px;display:inline-flex;align-items:baseline;gap:18px;padding:16px 28px;border:2px solid var(--light);background:rgba(0,0,0,.25)">
+    <span id="hgN" style="font:400 clamp(3rem,8vw,4.6rem)/1 Georgia,serif;color:var(--light)">&hellip;</span>
+    <span style="text-align:left"><span id="hgL" style="display:block;font:700 18px Arial,sans-serif;letter-spacing:.06em;color:var(--text)"></span><span id="hgD" style="display:block;font:13px Arial,sans-serif;color:var(--muted)"></span></span>
+  </div>
   <div class="ornament"></div>
   <div class="btns">
-    <a class="button lucky big" href="https://payhip.com/buy?link=7GDAe" style="background:linear-gradient(180deg,#e2c887,#c6a15b);color:#17120a;border-color:#f1eadb;box-shadow:0 0 0 3px rgba(226,200,135,.25),0 6px 18px rgba(198,161,91,.4)">&#9889; THE BOOK &middot; &euro;38<span class="sub" style="color:#3a2a0c">The complete guide &middot; 33 languages</span></a>
-    <a class="button fill" href="#latest">Latest analysis</a>
-    <a class="button" href="/framework/#decisions">Start with a question</a>
-    <a class="button" href="/toolkit.html">&#9733; Trader&rsquo;s Toolkit</a>
+    <a class="button lucky big" href="mailto:DecisionFramework@telenet.be?subject=Waiting%20list%20%E2%80%93%20GCI%20institutional%20access%202027&amp;body=Firm%3A%0AName%20and%20role%3A%0AHow%20you%20would%20use%20the%20index%3A%0A">&#9654; JOIN THE 2027 WAITING LIST<span class="sub">Institutional access &middot; funds, banks, data vendors &middot; limited places</span></a>
+    <a class="button fill" href="https://desk.decisionframework.online/">See the full record</a>
+    <a class="button" href="#latest">Latest analysis</a>
   </div>
-  <p class="small">The framework is available in 33 languages. <a href="/framework/#languages">Choose yours</a>.</p>
-  <p class="small" style="margin-top:8px">Received a licence code? <a href="/license/" style="color:var(--light)">&#10022; Activate it here</a>.</p>
+  <p class="small">Conditions, not a call to buy or sell. Written by the author of <a href="/framework/"><em>The Gold Investor</em></a>, in 33 languages.</p>
 </header>
+<script>
+(function(){var s=function(v){return (v>0?'+':v<0?'\u2212':'')+Math.abs(v)};
+fetch('https://desk.decisionframework.online/api/public').then(function(r){return r.json()}).then(function(d){if(!d.core)return;
+document.getElementById('hgN').textContent=s(d.core.score);document.getElementById('hgL').textContent=d.core.label||'';
+document.getElementById('hgD').textContent='US close, '+new Date(d.core.date+'T12:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});}).catch(function(){document.getElementById('heroGci').style.display='none'});})();
+</script>
 
 <main>
 
