@@ -95,7 +95,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--light);outline-offs
 .alba-hi{outline:3px solid var(--light);outline-offset:6px;box-shadow:0 0 0 10px rgba(226,200,135,.12),0 0 40px rgba(226,200,135,.35);transition:outline-color .3s,box-shadow .3s}
 #albaCap{position:fixed;left:50%;bottom:18px;transform:translateX(-50%);width:min(760px,calc(100% - 24px));z-index:60;display:none;align-items:center;gap:14px;padding:12px 16px;background:rgba(17,18,20,.94);border:1px solid var(--gold);box-shadow:0 8px 30px rgba(0,0,0,.5);font:15px/1.45 Arial,sans-serif;color:var(--text)}#albaCap.show{display:flex}#albaCap b{color:var(--light);font-weight:700;white-space:nowrap}#albaCap span{flex:1}#albaCap button{min-height:40px;padding:0 14px;background:transparent;border:1px solid var(--gold);color:var(--light);font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 @media (prefers-reduced-motion:reduce){.alba-hi{transition:none}}</style>
-<style>.button.lucky{background:linear-gradient(180deg,#d4202f,#a50f1c);color:#ffe08a;border:1px solid #e2c887;font-weight:700;letter-spacing:.04em;box-shadow:0 0 0 3px rgba(212,32,47,.18),0 6px 18px rgba(165,15,28,.35)}.button.lucky:hover{background:linear-gradient(180deg,#e52a3a,#b5121f);color:#fff2c4}.button.lucky .sub{display:block;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.06em;color:#ffd36a;margin-top:2px}.button.lucky.big{font-size:1.05rem;padding:14px 22px}</style>
+<style>.button.lucky{background:linear-gradient(180deg,#2f8cff,#0d4f7c);color:#ffffff;border:1px solid #e2c887;font-weight:700;letter-spacing:.04em;box-shadow:0 0 0 3px rgba(47,140,255,.18),0 6px 18px rgba(13,79,124,.35)}.button.lucky:hover{background:linear-gradient(180deg,#5aa6ff,#1a6fd1);color:#ffffff}.button.lucky .sub{display:block;font:600 12px/1.4 Arial,sans-serif;letter-spacing:.06em;color:#cfe6ff;margin-top:2px}.button.lucky.big{font-size:1.05rem;padding:14px 22px}</style>
 <script src="/tier.js?v=20261213" defer></script>
 </head>
 <body>
@@ -228,20 +228,20 @@ document.querySelectorAll('.vplay').forEach(function(b){b.addEventListener('clic
       #desk-plans .plan{position:relative;display:flex;flex-direction:column;padding:30px 26px 26px;background:var(--surface);border:1px solid var(--line);color:var(--text);text-decoration:none;transition:.2s}
       #desk-plans .plan:hover{border-color:var(--light);transform:translateY(-2px)}
       #desk-plans .plan.best{border:2px solid var(--light);background:linear-gradient(180deg,rgba(198,161,91,.16),var(--surface) 60%);box-shadow:0 10px 30px rgba(0,0,0,.35)}
-      #desk-plans .flag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 14px;background:linear-gradient(180deg,#d4202f,#a50f1c);color:#ffe08a;border:1px solid #e2c887;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
+      #desk-plans .flag{position:absolute;top:-14px;left:50%;transform:translateX(-50%);white-space:nowrap;padding:5px 14px;background:linear-gradient(180deg,#2f8cff,#0d4f7c);color:#ffffff;border:1px solid #e2c887;font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase}
       #desk-plans .term{font:12px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:var(--light)}
       #desk-plans .amt{font-size:52px;line-height:1;margin:14px 0 6px;color:var(--text)}
       #desk-plans .amt s{font-size:22px;color:var(--muted);margin-left:8px}
       #desk-plans .per{font:14px Arial,sans-serif;color:var(--light);margin-bottom:16px}
       #desk-plans .plan p{color:var(--muted);font-size:15px;margin:0 0 22px;flex:1}
       #desk-plans .cta{display:block;padding:14px 16px;text-align:center;font:700 14px Arial,sans-serif;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--gold);color:var(--light)}
-      #desk-plans .best .cta{background:linear-gradient(180deg,#d4202f,#a50f1c);color:#ffe08a;border-color:#e2c887;box-shadow:0 0 0 3px rgba(212,32,47,.18),0 6px 18px rgba(165,15,28,.35)}
+      #desk-plans .best .cta{background:linear-gradient(180deg,#2f8cff,#0d4f7c);color:#ffffff;border-color:#e2c887;box-shadow:0 0 0 3px rgba(47,140,255,.18),0 6px 18px rgba(13,79,124,.35)}
       #desk-plans .inside{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 26px;margin:26px 0 0;padding:0;list-style:none;color:var(--muted);font-size:15px}
       #desk-plans .inside li{padding-left:18px;position:relative}
       #desk-plans .inside li::before{content:"\2726";position:absolute;left:0;color:var(--gold);font-size:12px;top:3px}
       #desk-plans .orbook{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px;margin-top:30px;padding:22px 26px;border:1px dashed var(--line);background:rgba(198,161,91,.06)}
       #desk-plans .orbook p{margin:0;color:var(--text)}
-      #desk-plans .bfbar{display:none;margin-top:26px;padding:14px 18px;background:linear-gradient(90deg,#a50f1c,#d4202f);color:#ffe08a;font:700 15px Arial,sans-serif;letter-spacing:.04em;text-align:center}
+      #desk-plans .bfbar{display:none;margin-top:26px;padding:14px 18px;background:linear-gradient(90deg,#0d4f7c,#2f8cff);color:#ffffff;font:700 15px Arial,sans-serif;letter-spacing:.04em;text-align:center}
       @media(max-width:860px){#desk-plans .plans,#desk-plans .inside{grid-template-columns:1fr}#desk-plans .plan.best{order:-1}}
     </style>
     <div class="wrap">
@@ -277,14 +277,14 @@ document.querySelectorAll('.vplay').forEach(function(b){b.addEventListener('clic
         <p><a class="button quiet" href="https://www.linkedin.com/in/filipallaert/" target="_blank" rel="noopener">LinkedIn</a> <a class="button quiet" href="/media.html">Media</a></p>
       </div>
       <div class="df-signup">
-        <div style="display:inline-block;margin-bottom:10px;padding:5px 12px;background:linear-gradient(180deg,#d4202f,#a50f1c);border:1px solid #e2c887;color:#ffe08a;font:700 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase">&#9733; Free &middot; every Sunday</div>
+        <div style="display:inline-block;margin-bottom:10px;padding:5px 12px;background:linear-gradient(180deg,#2f8cff,#0d4f7c);border:1px solid #e2c887;color:#ffffff;font:700 12px Arial,sans-serif;letter-spacing:.12em;text-transform:uppercase">&#9733; Free &middot; every Sunday</div>
         <h3>The Sunday Weather Report</h3>
         <p>Inflation, deflation, stagflation or a disinflation boom: every Sunday, which of the four economic weathers the market is pricing, what changed this week, and where gold, real rates and oil stand. Five minutes, straight from a trader&rsquo;s desk.</p>
         <p><strong style="color:#e2c887">Bonus:</strong> the free preview of <em>The Gold Investor</em> in your language, and <strong style="color:#e2c887">extra savings on the full deal</strong>: the book for &euro;35 instead of &euro;38.</p>
         <form action="https://app.kit.com/forms/9913050/subscriptions" method="post">
           <label for="df-email" style="position:absolute;left:-9999px">Email address</label>
           <input id="df-email" type="email" name="email_address" placeholder="Your email address" required autocomplete="email">
-          <button type="submit" style="width:100%;padding:15px 18px;background:linear-gradient(180deg,#d4202f,#a50f1c);color:#ffe08a;border:1px solid #e2c887;font:700 15px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:0 0 0 3px rgba(212,32,47,.18),0 6px 18px rgba(165,15,28,.35)">&#9993; Send me the Sunday report</button>
+          <button type="submit" style="width:100%;padding:15px 18px;background:linear-gradient(180deg,#2f8cff,#0d4f7c);color:#ffffff;border:1px solid #e2c887;font:700 15px Arial,sans-serif;letter-spacing:.06em;text-transform:uppercase;cursor:pointer;box-shadow:0 0 0 3px rgba(47,140,255,.18),0 6px 18px rgba(13,79,124,.35)">&#9993; Send me the Sunday report</button>
         </form>
         <p class="df-small">You&rsquo;ll get a confirmation email first: click the link in it to start (check your spam folder if it doesn&rsquo;t show up). Unsubscribe anytime.</p>
       </div>
