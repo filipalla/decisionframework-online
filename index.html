@@ -135,7 +135,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--light);outline-offs
   <div class="btns">
     <a class="button lucky big" href="/free-preview.html">&#127873; FREE BOOK PREVIEW<span class="sub">33 languages &middot; 免费试读 &middot; मुफ़्त पूर्वावलोकन</span></a>
     <a class="button lucky big" href="https://payhip.com/buy?link=7GDAe" style="background:linear-gradient(180deg,#e2c887,#c6a15b);color:#17120a;border-color:#f1eadb;box-shadow:0 0 0 3px rgba(226,200,135,.25),0 6px 18px rgba(198,161,91,.4)">&#9889; THE BOOK &middot; &euro;38<span class="sub" style="color:#3a2a0c">The complete guide &middot; 33 languages</span></a>
-    <button type="button" class="button alba" id="albaBtn" data-label="&#9654; LISTEN: A 45-SECOND TOUR">&#9654; LISTEN: A 45-SECOND TOUR<span class="sub">Alba shows you the live indicators</span></button>
     <a class="button fill" href="#latest">Latest analysis</a>
     <a class="button" href="#decisions">Start with a question</a>
     <a class="button" href="/toolkit.html">&#9733; Trader&rsquo;s Toolkit</a>
@@ -464,14 +463,6 @@ document.querySelectorAll('.vplay').forEach(function(b){b.addEventListener('clic
   var g=function(q){return document.querySelector(q)};
   var Q='#decisions .journey .q:nth-of-type(';
   var tracks={
-    albaBtn:{src:'/audio/alba-welcome.mp3',cues:[
-      {t:0,el:null,say:'This is The Gold Decision Framework. No hype, no predictions. Just the numbers that move gold, silver and oil, and what they mean for your next decision.'},
-      {t:11.4,el:'#indicators .wrap > h2',say:'Here is the dashboard behind the analysis.'},
-      {t:15.1,el:'#indicators .tips',say:'First, the real interest rate. It is what it costs to hold cash instead of gold. When it rises, gold normally struggles.'},
-      {t:25.5,el:'#indicators .grid3i .ind:nth-child(1)',say:'Next, gold itself, over the past twelve months.'},
-      {t:29.9,el:'#indicators .grid3i',say:'And two baskets of commodities, to see if the whole complex moves with it.'},
-      {t:35.4,el:'#indLinks',say:'Below, the full panels: crack spreads, the Shanghai and India premiums, the dollar balance, metal ratios, and the Hormuz tracker.'},
-      {t:44.4,el:'#decisions',say:'Pick one question. Decide, don\u2019t guess.'}]},
     albaFive:{src:'/audio/alba-five-questions.mp3',cues:[
       {t:0,el:'#decisions .journey',say:'Every gold decision runs through five questions.'},
       {t:4.3,el:Q+'1)',say:'One. Why gold, and why now? Look at real rates, the dollar, and confidence in money and central banks.'},
