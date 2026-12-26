@@ -133,7 +133,7 @@ footer{margin-top:70px;padding:28px 0;border-top:1px solid var(--line);font:13px
 </head>
 <body data-tier-prompt="off">
 <style>
-.gci{display:grid;grid-template-columns:1.3fr 1fr;gap:18px;margin-top:10px}
+.gci{display:grid;grid-template-columns:1fr;gap:18px;margin-top:10px}
 .card{border:1px solid var(--line);background:linear-gradient(180deg,rgba(198,161,91,.10),rgba(198,161,91,.02));padding:26px 28px}
 .card h3{font-weight:400;font-size:1.3rem;margin:8px 0}.card p{color:var(--muted);margin:0 0 14px}
 .score{font-size:clamp(3.6rem,10vw,6rem);line-height:1;color:var(--light)}.lbl{font:600 19px Arial,sans-serif;margin-top:6px}
@@ -162,14 +162,13 @@ form.nl button{padding:14px 22px;background:var(--gold);border:0;color:#111214;f
   <section aria-labelledby="h-gci">
     <h2 id="h-gci">Today&rsquo;s reading</h2>
     <div class="gci">
-      <div class="card"><div class="eyebrow">Gold Confidence Index &middot; core</div><div class="score" id="core">&hellip;</div><div class="lbl" id="coreL"></div><div class="meta" id="coreM"></div></div>
-      <div class="card"><div class="eyebrow">Engine v2 &middot; live test</div><div class="score" style="font-size:clamp(2.6rem,7vw,4rem)" id="v2">&hellip;</div><div class="lbl" id="v2L"></div><p class="meta"><a href="https://desk.decisionframework.online/">See the full record &rarr;</a></p></div>
+      <div class="card"><div class="eyebrow">Gold Confidence Index</div><div class="score" id="core">&hellip;</div><div class="lbl" id="coreL"></div><div class="meta" id="coreM"></div><p class="meta"><a href="https://desk.decisionframework.online/">See the full record &rarr;</a></p></div>
     </div>
   </section>
   <section aria-labelledby="h-work">
     <h2 id="h-work">Work with the index</h2>
     <div class="three">
-      <div class="card"><div class="eyebrow">Institutional access &middot; opening 2027</div><h3>Live readings, the full record and the engine behind it</h3><p>For funds, banks, data vendors and product issuers. Places for the first design partners are limited.</p><p style="margin:14px 0 0;color:var(--text);font-size:.98rem"><strong style="color:var(--light);font-weight:400">The public reading is one number a day.</strong> Behind it sits a private record built three times a day since February 2026: the full history, the session-by-session readings and the engine that produces them.</p><a class="btn main" href="mailto:DecisionFramework@telenet.be?subject=Waiting%20list%20%E2%80%93%20GCI%20institutional%20access%202027&amp;body=Firm%3A%0AName%20and%20role%3A%0AHow%20you%20would%20use%20the%20index%3A%0A">&#9654; Join the 2027 waiting list</a></div>
+      <div class="card"><div class="eyebrow">Institutional access &middot; opening 2027</div><h3>Live readings, the full record and the engine behind it</h3><p>For funds, banks, data vendors and product issuers. Places for the first design partners are limited.</p><p style="margin:14px 0 0;color:var(--text);font-size:.98rem"><strong style="color:var(--light);font-weight:400">The public reading is one number a day.</strong> Behind it sits the full record since February 2026.</p><a class="btn main" href="mailto:DecisionFramework@telenet.be?subject=Waiting%20list%20%E2%80%93%20GCI%20institutional%20access%202027&amp;body=Firm%3A%0AName%20and%20role%3A%0AHow%20you%20would%20use%20the%20index%3A%0A">&#9654; Join the 2027 waiting list</a></div>
       <div class="card"><div class="eyebrow">Founding Supporter</div><div class="big">&euro;199</div><p style="margin-top:12px">Back an independent gold index: your name on the supporters wall and a monthly letter.</p><a class="btn" href="https://payhip.com/order?link=yDxR5">Become a supporter</a></div>
       <div class="card"><div class="eyebrow">Founder call</div><div class="big">&euro;500<span style="font-size:1rem;color:var(--muted)"> / hour</span></div><p style="margin-top:12px">One hour with Filip Allaert on gold market structure and the index. Not investment advice.</p><a class="btn" href="https://payhip.com/b/IeqNx">Request a call</a></div>
     </div>
@@ -191,7 +190,6 @@ var band=function(v){return v>=40?'Strong tailwind':v>=15?'Tailwind':v>-15?'Bala
 var esc=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 fetch('https://desk.decisionframework.online/api/public').then(function(r){return r.json()}).then(function(d){
  if(d.core){document.getElementById('core').textContent=sign(d.core.score);document.getElementById('coreL').textContent=d.core.label||band(d.core.score);document.getElementById('coreM').textContent='After the US close, '+new Date(d.core.date+'T12:00Z').toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short',year:'numeric'});}
- if(d.v2){document.getElementById('v2').textContent=sign(d.v2.score);document.getElementById('v2L').textContent=band(d.v2.score);}
 }).catch(function(){document.getElementById('core').textContent='\u2013';});
 var f=document.getElementById('nl'),em=document.getElementById('em'),nm=document.getElementById('nm'),nb=document.getElementById('nb');
 f.addEventListener('submit',function(e){e.preventDefault();var m=em.value.trim();if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)){nm.textContent='Please enter a valid email address.';return;}
